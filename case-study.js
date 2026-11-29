@@ -16,12 +16,22 @@
       if (e.target === md) md.classList.remove('on');
     });
     const form = document.getElementById('f');
+    const fe = document.getElementById('fe');
     if (form) {
       form.addEventListener('submit', function (e) {
         e.preventDefault();
-        const fb = document.getElementById('fb');
-        if (fb) {
-          fb.innerHTML = '<h3>Pilot request received.</h3><p style="color:#58585a">We\'ll review your product and reply within 1 business day with next steps.</p>';
+        if (fe) fe.classList.remove('on');
+        try {
+          if (!form.checkValidity()) {
+            if (fe) fe.classList.add('on');
+            return;
+          }
+          const fb = document.getElementById('fb');
+          if (fb) {
+            fb.innerHTML = '<h3>Request received.</h3><p style="color:#58585a;line-height:1.5">Thanks for reaching out. We’ll review your product and reply by email with next steps.</p>';
+          }
+        } catch (_) {
+          if (fe) fe.classList.add('on');
         }
       });
     }

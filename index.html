@@ -77,12 +77,14 @@ section{padding:80px 0}
 .sol h3{font-size:26px;letter-spacing:-.03em;margin-bottom:12px;line-height:1.1}
 .sol p{color:#58585a;font-size:15.5px}
 .price{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
-.tier{border-radius:var(--r);padding:40px;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;gap:28px;min-height:380px}
+.tier{border-radius:var(--r);padding:40px;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;gap:24px;min-height:380px}
 .tier.dark{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.tier .amt{font-size:84px;letter-spacing:-.05em;line-height:1}
-.tier .amt small{font-size:20px;color:var(--mute);letter-spacing:-.02em}
+.tier .amt{font-size:clamp(54px,5.2vw,80px);letter-spacing:-.05em;line-height:1;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.tier .amt small{font-size:18px;color:var(--mute);letter-spacing:-.02em}
+.tier-lead{font-size:17px;line-height:1.5;color:#58585a;max-width:460px}
+.tier-note{font-size:13.5px;line-height:1.5;color:var(--mute);max-width:460px}
 .tier ul{list-style:none;margin-top:auto;font-size:15.5px}
-.tier li{padding:12px 0;border-top:1px solid var(--line)}
+.tier li{padding:14px 0;border-top:1px solid var(--line)}
 .tier.dark li{border-color:rgba(255,255,255,.14)}
 .tier.dark .btn{background:var(--bg);color:var(--ink)}
 .tier.dark .btn:hover{background:var(--accent);color:#fff}
@@ -117,7 +119,8 @@ details[open] summary::after{content:"–"}
 details p{margin-top:16px;color:#58585a;max-width:620px;font-size:16.5px}
 /* cta */
 .cta{text-align:left}
-.cta h2{font-size:clamp(44px,8vw,128px);letter-spacing:-.05em;margin:28px 0 48px;max-width:1100px}
+.cta h2{font-size:clamp(44px,8vw,128px);letter-spacing:-.05em;margin:28px 0 28px;max-width:1100px}
+.cta .cta-lead{font-size:clamp(17px,1.5vw,21px);line-height:1.48;color:#58585a;max-width:620px;margin:0 0 36px}
 .cta .row{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 .cta .row span{color:var(--mute);font-size:14px}
 .btn.lg{height:60px;padding:0 32px;font-size:17px;border-radius:14px}
@@ -133,10 +136,14 @@ footer .lead{font-size:22px;letter-spacing:-.03em;max-width:340px;line-height:1.
 /* modal */
 .md{position:fixed;inset:0;background:rgba(20,20,20,.5);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
 .md.on{display:flex}
-.box{background:var(--bg);border-radius:var(--r);padding:40px;width:100%;max-width:480px}
+.box{background:var(--bg);border-radius:var(--r);padding:40px;width:100%;max-width:500px}
 .box h3{font-size:32px;letter-spacing:-.04em;margin:12px 0 24px}
-.box input{width:100%;height:52px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:0 16px;font:400 16px 'Inter Tight',sans-serif;margin-bottom:12px;color:var(--ink)}
-.box input:focus{outline:2px solid var(--ink);outline-offset:1px}
+.box input,.box textarea{width:100%;height:52px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:0 16px;font:400 16px 'Inter Tight',sans-serif;margin-bottom:12px;color:var(--ink)}
+.box textarea{height:92px;padding:14px 16px;resize:vertical}
+.box input:focus,.box textarea:focus{outline:2px solid var(--ink);outline-offset:1px}
+.box-note{margin-top:12px;font-size:13px;color:var(--mute);text-align:center}
+.box-err{display:none;margin-bottom:12px;padding:12px 14px;border-radius:10px;background:rgba(204,85,0,.1);border:1px solid rgba(204,85,0,.28);color:#8f3200;font-size:14px;line-height:1.4}
+.box-err.on{display:block}
 .box .x{float:right;background:none;border:0;font-size:14px;color:var(--mute);cursor:pointer}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -308,12 +315,6 @@ h2 em .ser,h1 em .ser{color:inherit}
 <a href="work/story-book.html"><span>04</span>Falohop Library<span>Bilingual story book &amp; characters</span><span>↗</span></a>
 </div>
 <div class="brands rv"><span>Herb, Roots &amp; Co.</span><span>Asa Cha</span><span>Calibré</span><span>Falohop Library</span><span>Ember &amp; Oak</span></div>
-<div class="stats rv" style="margin-top:48px">
-<div class="stat"><span class="cap">Brands</span><div><strong>48+</strong><p>Food, beverage and skincare brands on a weekly drop.</p></div></div>
-<div class="stat dark"><span class="cap">Delivered</span><div><strong>150+</strong><p>Studio ads shipped and live on Meta and TikTok.</p></div></div>
-<div class="stat"><span class="cap">Turnaround</span><div><strong>48h</strong><p>From request to polished, approved asset.</p></div></div>
-<div class="stat"><span class="cap">Every week</span><div><strong>20</strong><p>Static and motion ads, in your inbox.</p></div></div>
-</div>
 </div></section>
 
 <section id="problem"><div class="wrap">
@@ -384,13 +385,28 @@ h2 em .ser,h1 em .ser{color:inherit}
 </div>
 <div class="team rv"><div class="quote">“The machine does the heavy lifting. A person always has the last look.”</div>
 <div class="ppl"><div>Amira Hale<span>Creative Director</span></div><div>Jonas Weber<span>Packaging Designer</span></div><div>Priya Nair<span>Senior Art Director</span></div></div></div>
-<div id="pricing" class="eldv_block rv" style="margin-top:110px;scroll-margin-top:96px"><div class="cap">[ Pricing ] <b>Two ways to start</b></div></div>
+<div id="pricing" class="eldv_block rv" style="margin-top:110px;scroll-margin-top:96px"><div class="cap">[ Pricing ] <b>Paid Pilot</b></div></div>
 <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
+<h2 class="rv" style="max-width:1100px;margin-bottom:40px">Start with one <span class="ser">product.</span></h2>
 <div class="price rv" style="margin-top:0">
-<div class="tier"><span class="cap">One-time</span><div class="amt">$1,500</div><div><h3 style="font-size:26px;letter-spacing:-.03em">Launch Sprint</h3></div>
-<ul><li>Your master Brand Twin</li><li>Launch pack of studio statics</li><li>Senior designer review</li></ul><button class="btn ghost" data-open>Start a $1,500 pilot</button></div>
-<div class="tier dark"><span class="cap">Monthly</span><div class="amt">$2,500<small>/mo</small></div><div><h3 style="font-size:26px;letter-spacing:-.03em">Weekly Growth Engine</h3></div>
-<ul><li>20 static &amp; motion ads every week</li><li>Meta &amp; TikTok formats</li><li>Dashboard &amp; seasonal campaigns</li></ul><button class="btn" data-open>Start the engine</button></div>
+<div class="tier">
+  <span class="cap">Paid Pilot</span>
+  <div class="amt">$1,500 <small>· One-time project</small></div>
+  <p class="tier-lead">For packaged-goods brands that already have approved packaging and want fresh creative to test on Meta.</p>
+  <p class="tier-note" style="margin-top:auto">We confirm timing after reviewing your product references and artwork. Additional SKUs and formats can be quoted separately.</p>
+  <button class="btn" data-open>Start a pilot</button>
+</div>
+<div class="tier dark">
+  <span class="cap">What’s included</span>
+  <ul style="margin-top:0">
+    <li>One SKU and a reusable digital product asset</li>
+    <li>Two distinct ad concepts with hooks and on-image copy</li>
+    <li>Three finished static ads in 4:5 feed format</li>
+    <li>One short motion ad in 9:16 vertical format</li>
+    <li>Designer review and one consolidated revision round</li>
+    <li>Final JPG and MP4 files for your team to upload</li>
+  </ul>
+</div>
 </div>
 </div></section>
 
@@ -398,9 +414,9 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="prl_wrap" data-anm-process-rail data-anm-scrub="0.25" data-anm-bead-size="10" data-anm-sticky="true" data-anm-stagger="0.08">
   <div class="prl_stage">
     <div>
-      <div class="eldv_block rv"><div class="cap">[ 04 ] <b>How it works</b></div></div>
+      <div class="eldv_block rv"><div class="cap">[ 04 ] <b>Process</b></div></div>
       <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
-      <h2 class="rv">Service-as-a-software, <em>in three <span class="ser">steps.</span></em></h2>
+      <h2 class="rv">From packaging files to finished <span class="ser">ads.</span></h2>
     </div>
     <div class="prl_rail" data-anm-prl-rail>
       <svg class="prl_svg prl_svg_desktop" viewBox="0 0 1200 40" aria-hidden="true" focusable="false">
@@ -413,31 +429,31 @@ h2 em .ser,h1 em .ser{color:inherit}
       <ol class="prl_steps steps-rail">
         <li class="prl_step" data-anm-prl-step>
           <button type="button" class="prl_step_btn">
-            <span class="prl_step_num" data-anm-prl-num aria-hidden="true">Step 01</span>
-            <span class="prl_step_title">Lock in your Twin</span>
-            <span class="prl_step_text">Send us your dielines or 5 product photos. Our creative director builds your master 3D/AI Brand Twin.</span>
+            <span class="prl_step_num" data-anm-prl-num aria-hidden="true">01</span>
+            <span class="prl_step_title">Send us one product</span>
+            <span class="prl_step_text">Share your product page, packaging artwork, and clear photos or renders. Tell us what you’re promoting and who you want to reach.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <img src="bakery_dieline.jpg" alt="Lock in your Brand Twin from packaging dielines" loading="lazy" />
+              <img src="bakery_dieline.jpg" alt="Send us one product — packaging artwork and product references" loading="lazy" />
             </span>
           </button>
         </li>
         <li class="prl_step" data-anm-prl-step>
           <button type="button" class="prl_step_btn">
-            <span class="prl_step_num" data-anm-prl-num aria-hidden="true">Step 02</span>
-            <span class="prl_step_title">Weekly creative drops</span>
-            <span class="prl_step_text">Request seasonal campaigns in your dashboard—or let our team pitch and produce your weekly Meta/TikTok ad packs automatically.</span>
+            <span class="prl_step_num" data-anm-prl-num aria-hidden="true">02</span>
+            <span class="prl_step_title">Approve the product and direction</span>
+            <span class="prl_step_text">We create a reusable digital version of your product and propose two ad concepts. You review the product and creative direction before we finish the batch.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <img src="bakery_studio.jpg" alt="Weekly creative drops of studio packaging ads" loading="lazy" />
+              <img src="bakery_studio.jpg" alt="Approve the reusable digital product asset and two ad concepts" loading="lazy" />
             </span>
           </button>
         </li>
         <li class="prl_step" data-anm-prl-step>
           <button type="button" class="prl_step_btn">
-            <span class="prl_step_num" data-anm-prl-num aria-hidden="true">Step 03</span>
-            <span class="prl_step_title">Senior human polish</span>
-            <span class="prl_step_text">Every asset passes through an experienced packaging &amp; brand designer for typography, color accuracy and print/ad compliance.</span>
+            <span class="prl_step_num" data-anm-prl-num aria-hidden="true">03</span>
+            <span class="prl_step_title">Get your creative batch</span>
+            <span class="prl_step_text">We deliver three static ads and one short vertical motion ad. One consolidated revision round is included so you can gather feedback from your team in one pass.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <img src="studio_shoot.jpg" alt="Senior human polish and studio art direction" loading="lazy" />
+              <img src="studio_shoot.jpg" alt="Get three static ads and one short vertical motion ad" loading="lazy" />
             </span>
           </button>
         </li>
@@ -446,23 +462,23 @@ h2 em .ser,h1 em .ser{color:inherit}
   </div>
 </div>
 <div class="sheet rv">
-<div class="sheet-top"><span class="cap">[ Contact sheet ] <b>One pack, four outputs</b></span><span class="cap">Roll 12 / Frames 01–04</span></div>
+<div class="sheet-top"><span class="cap">[ Contact sheet ] <b>One pack, four outputs</b></span><span class="cap">Pilot Batch / Frames 01–04</span></div>
 <div class="sheet-row">
-<figure class="cs"><i></i><img src="sauce_dieline.jpg" alt="Dieline"><figcaption><span>01 Dieline</span><span>Input</span></figcaption></figure>
-<figure class="cs"><i></i><img src="sauce_studio.jpg" alt="Studio"><figcaption><span>02 Studio</span><span>Twin</span></figcaption></figure>
-<figure class="cs"><i></i><img src="studio_shoot.jpg" alt="Scene"><figcaption><span>03 Scene</span><span>Motion</span></figcaption></figure>
-<figure class="cs"><i></i><img src="cosmetics_studio.jpg" alt="Ad"><figcaption><span>04 Ad</span><span>Meta</span></figcaption></figure>
+<figure class="cs"><i></i><img src="sauce_dieline.jpg" alt="Dieline"><figcaption><span>01 Artwork</span><span>Input</span></figcaption></figure>
+<figure class="cs"><i></i><img src="sauce_studio.jpg" alt="Studio"><figcaption><span>02 Product</span><span>Asset</span></figcaption></figure>
+<figure class="cs"><i></i><img src="studio_shoot.jpg" alt="Scene"><figcaption><span>03 Static 4:5</span><span>Meta</span></figcaption></figure>
+<figure class="cs"><i></i><img src="cosmetics_studio.jpg" alt="Ad"><figcaption><span>04 Motion 9:16</span><span>Vertical</span></figcaption></figure>
 </div></div>
 <div class="dash rv">
-<aside><div class="logo">BrandTwin®</div><span class="on">Drops</span><span>Brand Twin</span><span>Requests</span><span>Library</span><span>Billing</span></aside>
+<aside><div class="logo">BrandTwin®</div><span class="on">Pilot batch</span><span>Product asset</span><span>Concepts</span><span>Revisions</span><span>Delivery</span></aside>
 <main>
-<div class="dh"><h4>Week 12 drop</h4><span class="btn sm">Request campaign</span></div>
-<div class="dm"><div><strong>20</strong><span>Assets delivered</span></div><div><strong>48h</strong><span>Avg. turnaround</span></div><div><strong>100%</strong><span>Label accuracy</span></div></div>
+<div class="dh"><h4>Paid pilot deliverables</h4><span class="btn sm" data-open>Start a pilot</span></div>
+<div class="dm"><div><strong>04</strong><span>Finished assets (3 JPG + 1 MP4)</span></div><div><strong>02</strong><span>Distinct ad concepts</span></div><div><strong>01</strong><span>Consolidated revision round</span></div></div>
 <div class="dg">
-<div><img src="sauce_studio.jpg" alt=""><div class="it"><span>Sauce_01</span><span>Approved</span></div></div>
-<div><img src="bakery_studio.jpg" alt=""><div class="it"><span>Box_02</span><span>Approved</span></div></div>
-<div><img src="cosmetics_studio.jpg" alt=""><div class="it"><span>Jar_03</span><span>In polish</span></div></div>
-<div><img src="studio_shoot.jpg" alt=""><div class="it"><span>Motion_04</span><span>Approved</span></div></div>
+<div><img src="sauce_studio.jpg" alt=""><div class="it"><span>Static_01 (4:5)</span><span>JPG</span></div></div>
+<div><img src="bakery_studio.jpg" alt=""><div class="it"><span>Static_02 (4:5)</span><span>JPG</span></div></div>
+<div><img src="cosmetics_studio.jpg" alt=""><div class="it"><span>Static_03 (4:5)</span><span>JPG</span></div></div>
+<div><img src="studio_shoot.jpg" alt=""><div class="it"><span>Motion_04 (9:16)</span><span>MP4</span></div></div>
 </div></main></div>
 </div></section>
 
@@ -474,20 +490,6 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="accordion_section rv" data-anm-accordion data-anm-allow-multiple="false" data-anm-icon-mode="both">
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
     <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
-      <span class="accordion_title">Will my label and logo be exact?</span>
-      <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
-        <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
-        <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
-      </span>
-    </button>
-    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
-      <div class="accordion_inner">
-        <p class="accordion_text">Yes. We build from your dielines and vector artwork, and a senior designer checks every asset against them before delivery.</p>
-      </div>
-    </div>
-  </div>
-  <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
-    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
       <span class="accordion_title">What do I need to send?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
@@ -496,13 +498,13 @@ h2 em .ser,h1 em .ser{color:inherit}
     </button>
     <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
       <div class="accordion_inner">
-        <p class="accordion_text">Your dielines, or five clear product photos. That's enough for us to build your master Brand Twin.</p>
+        <p class="accordion_text">Start with a link to the product you want to feature. For production, we’ll ask for approved label artwork, clear product photos or renders, and any brand guidelines or required wording.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
     <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
-      <span class="accordion_title">What formats do I get?</span>
+      <span class="accordion_title">Can you work from product photos?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
@@ -510,13 +512,13 @@ h2 em .ser,h1 em .ser{color:inherit}
     </button>
     <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
       <div class="accordion_inner">
-        <p class="accordion_text">Static and motion ads sized for Meta and TikTok, plus clean studio shots for your store.</p>
+        <p class="accordion_text">Photos are enough for us to assess the project and may work for an initial concept. For final ads where the label must be readable, we’ll confirm what artwork and references we need before you book.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
     <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
-      <span class="accordion_title">How fast do I get assets?</span>
+      <span class="accordion_title">What counts as an ad concept?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
@@ -524,13 +526,13 @@ h2 em .ser,h1 em .ser{color:inherit}
     </button>
     <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
       <div class="accordion_inner">
-        <p class="accordion_text">Requests are delivered within 48 hours, and your weekly pack of 20 lands in your inbox automatically.</p>
+        <p class="accordion_text">A concept is a distinct idea for selling the product, with its own hook and visual direction. For example, one ad might show how the product fits into a daily routine while another highlights a specific ingredient or feature. The pilot delivers four finished assets across two concepts.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
     <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
-      <span class="accordion_title">Can I cancel the monthly plan?</span>
+      <span class="accordion_title">How long does the pilot take?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
@@ -538,13 +540,13 @@ h2 em .ser,h1 em .ser{color:inherit}
     </button>
     <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
       <div class="accordion_inner">
-        <p class="accordion_text">Yes, anytime. The Brand Twin built for you stays yours.</p>
+        <p class="accordion_text">We’ll give you a delivery date before you book, once we’ve reviewed your files and confirmed the scope. We’ll also agree on when your team can review the product and creative direction.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
     <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
-      <span class="accordion_title">Who is behind the work?</span>
+      <span class="accordion_title">What files will I receive?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
@@ -552,7 +554,35 @@ h2 em .ser,h1 em .ser{color:inherit}
     </button>
     <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
       <div class="accordion_inner">
-        <p class="accordion_text">AI does the heavy lifting; senior art directors and packaging designers direct and finish every piece.</p>
+        <p class="accordion_text">You’ll receive three JPGs and one MP4 in the agreed formats. If you need editable files or an export of the digital product asset, tell us during scoping so we can confirm what’s available and include it in the quote.</p>
+      </div>
+    </div>
+  </div>
+  <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
+      <span class="accordion_title">Do you run the ads?</span>
+      <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
+        <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
+        <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
+      </span>
+    </button>
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
+      <div class="accordion_inner">
+        <p class="accordion_text">Your team or media buyer handles publishing, spend, and campaign management. We deliver the creative files for your team to test.</p>
+      </div>
+    </div>
+  </div>
+  <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
+      <span class="accordion_title">What if I want more creative after the pilot?</span>
+      <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
+        <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
+        <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
+      </span>
+    </button>
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
+      <div class="accordion_inner">
+        <p class="accordion_text">We can use the approved product asset for another batch or discuss a recurring schedule based on how often your team needs new concepts.</p>
       </div>
     </div>
   </div>
@@ -561,13 +591,14 @@ h2 em .ser,h1 em .ser{color:inherit}
 <section class="cta" id="cta"><div class="wrap">
 <div class="eldv_block rv"><div class="cap">[ 06 ] <b>Start</b></div></div>
 <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
-<h2 class="rv" style="margin-top:0">See your product in the studio <em>this <span class="ser">week.</span></em></h2>
-<div class="row rv"><button class="btn lg" data-open>Start a $1,500 pilot →</button><span>One product. Studio imagery, static ads &amp; short motion ready to test on Meta.</span></div>
+<h2 class="rv" style="margin-top:0">What product are you promoting <span class="ser">next?</span></h2>
+<p class="cta-lead rv">Send us the product you’d like to feature. We’ll review it and reply with next steps, the files we’d need, and an estimated timeline.</p>
+<div class="row rv"><button class="btn lg" data-open>Start a pilot →</button><span>$1,500 one-time project · Three JPGs &amp; one MP4 ready for Meta.</span></div>
 </div></section>
 
 <footer><div class="wrap">
 <div class="fg">
-<div class="lead">Studio-quality packaging ads, every week.</div>
+<div class="lead">Studio-quality packaging ads, built from your approved artwork.</div>
 <div><h5>Product</h5><ul><li><a href="#proof">Work</a></li><li><a href="#how">Process</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
 <div><h5>Company</h5><ul><li><a href="#top">About</a></li><li><a href="mailto:hello@brandtwin.com">Contact</a></li><li><a href="#" data-open>Start a pilot</a></li></ul></div>
 <div><h5>Follow</h5><ul><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">X / Twitter</a></li><li><a href="https://github.com/Waqasdevs/brandtwin">GitHub</a></li></ul></div>
@@ -576,20 +607,32 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="fb"><span>© 2026 BrandTwin. All rights reserved.</span><span><a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span></div>
 </div></footer>
 
-<div class="md" id="md"><form class="box" id="f">
+<div class="md" id="md"><form class="box" id="f" novalidate>
 <button type="button" class="x" id="cl">Close</button>
-<div class="cap">[ $1,500 Pilot Inquiry ]</div>
-<div id="fb"><h3>Start a pilot</h3>
-<input name="n" placeholder="Your name" required><input type="email" name="e" placeholder="Work email" required><input type="url" name="u" placeholder="Product or store URL — https://" required>
-<button class="btn" style="width:100%;justify-content:center">Request a $1,500 pilot →</button></div>
+<div class="cap">[ Pilot inquiry ]</div>
+<div id="fb"><h3>Tell us about your product</h3>
+<input name="n" placeholder="Your name" required>
+<input type="email" name="e" placeholder="Work email" required>
+<input type="url" name="u" placeholder="Product page URL" required>
+<textarea name="m" placeholder="What are you promoting? (Optional)"></textarea>
+<div class="box-err" id="fe" role="alert">Your inquiry couldn’t be sent. Please try again or email us directly.</div>
+<button class="btn" style="width:100%;justify-content:center">Request a pilot</button>
+<p class="box-note">We’ll use these details to reply about your project.</p></div>
 </form></div>
 
 <script>
-const md=document.getElementById('md');
+const md=document.getElementById('md'),form=document.getElementById('f'),fe=document.getElementById('fe');
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();md.classList.add('on')}));
 document.getElementById('cl').onclick=()=>md.classList.remove('on');
 md.addEventListener('click',e=>{if(e.target===md)md.classList.remove('on')});
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fb').innerHTML='<h3>Pilot request received.</h3><p style="color:#58585a">We\'ll review your product and reply within 1 business day with next steps.</p>'});
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  fe.classList.remove('on');
+  try{
+    if(!form.checkValidity()){fe.classList.add('on');return}
+    document.getElementById('fb').innerHTML='<h3>Request received.</h3><p style="color:#58585a;line-height:1.5">Thanks for reaching out. We’ll review your product and reply by email with next steps.</p>';
+  }catch(_){fe.classList.add('on')}
+});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>

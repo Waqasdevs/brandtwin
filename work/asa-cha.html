@@ -321,10 +321,11 @@
   <!-- CTA -->
   <section class="cta" id="cta">
     <div class="wrap">
-      <div class="eldv_block" data-cs-reveal><div class="cap">[ Start ] <b>$1,500 Pilot</b></div></div>
+      <div class="eldv_block" data-cs-reveal><div class="cap">[ Start ] <b>Paid Pilot</b></div></div>
       <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
-      <h2 data-cs-reveal>See your product in the studio <em>this <span class="ser">week.</span></em></h2>
-      <div class="row" data-cs-reveal><button class="btn lg" data-open>Start a $1,500 pilot →</button><span>One product. Studio imagery, static ads &amp; short motion ready to test on Meta.</span></div>
+      <h2 data-cs-reveal>What product are you promoting <span class="ser">next?</span></h2>
+      <p class="cta-lead" data-cs-reveal>Send us the product you’d like to feature. We’ll review it and reply with next steps, the files we’d need, and an estimated timeline.</p>
+      <div class="row" data-cs-reveal><button class="btn lg" data-open>Start a pilot →</button><span>$1,500 one-time project · Three JPGs &amp; one MP4 ready for Meta.</span></div>
     </div>
   </section>
 </main>
@@ -343,15 +344,18 @@
 </footer>
 
 <div class="md" id="md">
-  <form class="box" id="f">
+  <form class="box" id="f" novalidate>
     <button type="button" class="x" id="cl">Close</button>
-    <div class="cap">[ $1,500 Pilot Inquiry ]</div>
+    <div class="cap">[ Pilot inquiry ]</div>
     <div id="fb">
-      <h3>Start a pilot</h3>
+      <h3>Tell us about your product</h3>
       <input name="n" placeholder="Your name" required>
       <input type="email" name="e" placeholder="Work email" required>
-      <input type="url" name="u" placeholder="Product or store URL — https://" required>
-      <button class="btn" style="width:100%;justify-content:center">Request a $1,500 pilot →</button>
+      <input type="url" name="u" placeholder="Product page URL" required>
+      <textarea name="m" placeholder="What are you promoting? (Optional)"></textarea>
+      <div class="box-err" id="fe" role="alert">Your inquiry couldn’t be sent. Please try again or email us directly.</div>
+      <button class="btn" style="width:100%;justify-content:center">Request a pilot</button>
+      <p class="box-note">We’ll use these details to reply about your project.</p>
     </div>
   </form>
 </div>
