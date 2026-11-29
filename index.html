@@ -200,17 +200,20 @@ h2 em .ser,h1 em .ser{color:inherit}
 .hero>.wrap{flex:1;display:flex;flex-direction:column;width:100%;padding-top:104px;padding-bottom:36px;position:relative;z-index:3;pointer-events:none}
 .hero .cap{color:rgba(251,246,234,.72)}
 .hero .cap b{color:#FBF6EA}
-.hero h1{font-size:clamp(38px,4.9vw,84px);margin:18px 0 0;max-width:980px;color:#FBF6EA}
+.hero h1{font-size:clamp(42px,5.6vw,92px);line-height:.98;margin:16px 0 0;max-width:960px;color:#FBF6EA}
 .hero h1 .ser{color:#FBF6EA}
 .hero h1 em{color:rgba(251,246,234,.68)}
 .vt{color:rgba(251,246,234,.62);z-index:3;pointer-events:none}
 .hero-low{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
-.hero-low p{font-size:clamp(15px,1.2vw,17.5px);line-height:1.48;color:rgba(251,246,234,.86);max-width:460px;margin-bottom:22px}
+.hero-low p{font-size:clamp(15px,1.2vw,18px);line-height:1.5;color:rgba(251,246,234,.88);max-width:520px;margin-bottom:24px}
+.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;pointer-events:auto}
 .hero-low .btn{background:#FBF6EA;color:var(--ink);pointer-events:auto}
 .hero-low .btn:hover{background:var(--accent);color:#fff}
+.hero-link{display:inline-flex;align-items:center;height:44px;font-size:15px;font-weight:500;letter-spacing:-.01em;color:rgba(251,246,234,.94);border-bottom:1px solid rgba(251,246,234,.45);transition:color .2s,border-color .2s}
+.hero-link:hover{color:#fff;border-color:#fff}
 .case:nth-child(2),.case:nth-child(3){margin-top:0}
-@media(max-width:900px){.hero{height:100svh;min-height:640px}.hero>.wrap{padding-top:90px;padding-bottom:96px}.hero-low{flex-direction:column;align-items:flex-start;gap:16px;margin-top:auto}.hero-low p{margin-bottom:14px}}
-@media(max-height:700px) and (min-width:901px){.hero h1{font-size:clamp(36px,4.4vw,66px)}}
+@media(max-width:900px){.hero{height:100svh;min-height:640px}.hero>.wrap{padding-top:90px;padding-bottom:124px}.hero-low{flex-direction:column;align-items:flex-start;gap:16px;margin-top:auto}.hero-low p{margin-bottom:16px}.hero-actions{gap:14px 20px}}
+@media(max-height:700px) and (min-width:901px){.hero h1{font-size:clamp(38px,4.8vw,72px)}}
 </style>
 </head>
 <body>
@@ -228,18 +231,17 @@ h2 em .ser,h1 em .ser{color:inherit}
 
   <nav class="fnb_nav" data-anm-fnb-nav aria-label="Main">
     <a class="fnb_logo" data-anm-fnb-logo href="#top" aria-label="BrandTwin">
-      <span class="fnb_logo_text" data-anm-fnb-logo-text>BrandTwin®</span>
+      <span class="fnb_logo_text" data-anm-fnb-logo-text>BrandTwin</span>
     </a>
 
     <ul class="fnb_links">
       <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#proof">Work</a></li>
-      <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#problem">Problem</a></li>
-      <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#solution">Solution</a></li>
-      <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#how">How it works</a></li>
+      <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#how">Process</a></li>
+      <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#pricing">Pricing</a></li>
       <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#faq">FAQ</a></li>
     </ul>
 
-    <a class="fnb_cta" data-anm-fnb-cta href="#cta" data-open>Get free ads</a>
+    <a class="fnb_cta" data-anm-fnb-cta href="#cta" data-open>Start a pilot</a>
   </nav>
 </header>
 
@@ -272,31 +274,27 @@ h2 em .ser,h1 em .ser{color:inherit}
     </div>
     <div class="cs_stage" data-anm-cs-stage></div>
   </div>
-  <span class="vt l">Studio for packaged goods</span>
+  <span class="vt l">Packaging · Ad Studio</span>
   <span class="vt r">Est. 2026 — Worldwide</span>
   <div class="wrap">
-    <div class="cap rv">[ <b>Studio for packaged goods</b> ]</div>
-    <h1 class="rv">Your Product Packaging, Cloned Into an <span class="ser">Infinite</span> <em>Studio &amp; Ad Engine.</em></h1>
+    <div class="cap rv">[ <b>Creative studio for packaged goods</b> ]</div>
+    <h1 class="rv">Fresh ads for the product you already <span class="ser">sell.</span></h1>
     <div class="hero-low rv">
       <div>
-        <p>We train a private AI Brand Twin on your exact bottles, boxes, and labels—and our senior art directors deliver 20 conversion-ready static and motion ads to your inbox every week. Zero photoshoots. Zero warped labels.</p>
-        <button class="btn" data-open>Get 3 Free Custom Studio Ads of Your Product →</button>
+        <p>BrandTwin turns your approved packaging into studio imagery, static ads, and short motion for paid social. Start with one product and get a designer-reviewed creative batch ready to test on Meta.</p>
+        <div class="hero-actions">
+          <button class="btn" data-open>Start a $1,500 pilot →</button>
+          <a class="hero-link" href="#proof">See sample work →</a>
+        </div>
       </div>
     </div>
   </div>
 </header>
 
 <section id="proof" data-anm-fnb-hide-start><div class="wrap">
-<div class="eldv_block rv"><div class="cap">[ 01 ] <b>Social proof</b></div></div>
+<div class="eldv_block rv"><div class="cap">[ 01 ] <b>Work</b></div></div>
 <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
-<h2 class="rv" style="max-width:1100px">Packaged-goods brands ship campaigns <em>without ever booking a <span class="ser">studio.</span></em></h2>
-<div class="stats rv">
-<div class="stat"><span class="cap">Brands</span><div><strong>48+</strong><p>Food, beverage and skincare brands on a weekly drop.</p></div></div>
-<div class="stat dark"><span class="cap">Delivered</span><div><strong>150+</strong><p>Studio ads shipped and live on Meta and TikTok.</p></div></div>
-<div class="stat"><span class="cap">Turnaround</span><div><strong>48h</strong><p>From request to polished, approved asset.</p></div></div>
-<div class="stat"><span class="cap">Every week</span><div><strong>20</strong><p>Static and motion ads, in your inbox.</p></div></div>
-</div>
-<div class="brands rv"><span>Herb, Roots &amp; Co.</span><span>Asa Cha</span><span>Calibré</span><span>Falohop Library</span><span>Ember &amp; Oak</span></div>
+<h2 class="rv" style="max-width:1100px">One product, turned into a <em>finished <span class="ser">campaign.</span></em></h2>
 <div class="cases rv">
 <a class="case" href="work/herb-roots-co.html"><div class="frame"><img src="assets/work/herb-roots/01-spice-flatlay.jpg" alt="Herb, Roots &amp; Co. herbal cider pouch studio flatlay"></div><div class="ph"><b class="num">01</b><b style="font-weight:400;margin-right:auto">Herb, Roots &amp; Co.</b><span>Case study ↗</span></div></a>
 <a class="case" href="work/asa-cha.html"><div class="frame"><img src="assets/work/asa-cha/03-tin-in-hands.jpg" alt="Asa Cha Ceremonial Matcha tin studio shot"></div><div class="ph"><b class="num">02</b><b style="font-weight:400;margin-right:auto">Asa Cha</b><span>Case study ↗</span></div></a>
@@ -308,6 +306,13 @@ h2 em .ser,h1 em .ser{color:inherit}
 <a href="work/asa-cha.html"><span>02</span>Asa Cha<span>Ceremonial matcha</span><span>↗</span></a>
 <a href="work/calibre.html"><span>03</span>Calibré<span>Botanical skincare</span><span>↗</span></a>
 <a href="work/story-book.html"><span>04</span>Falohop Library<span>Bilingual story book &amp; characters</span><span>↗</span></a>
+</div>
+<div class="brands rv"><span>Herb, Roots &amp; Co.</span><span>Asa Cha</span><span>Calibré</span><span>Falohop Library</span><span>Ember &amp; Oak</span></div>
+<div class="stats rv" style="margin-top:48px">
+<div class="stat"><span class="cap">Brands</span><div><strong>48+</strong><p>Food, beverage and skincare brands on a weekly drop.</p></div></div>
+<div class="stat dark"><span class="cap">Delivered</span><div><strong>150+</strong><p>Studio ads shipped and live on Meta and TikTok.</p></div></div>
+<div class="stat"><span class="cap">Turnaround</span><div><strong>48h</strong><p>From request to polished, approved asset.</p></div></div>
+<div class="stat"><span class="cap">Every week</span><div><strong>20</strong><p>Static and motion ads, in your inbox.</p></div></div>
 </div>
 </div></section>
 
@@ -379,11 +384,11 @@ h2 em .ser,h1 em .ser{color:inherit}
 </div>
 <div class="team rv"><div class="quote">“The machine does the heavy lifting. A person always has the last look.”</div>
 <div class="ppl"><div>Amira Hale<span>Creative Director</span></div><div>Jonas Weber<span>Packaging Designer</span></div><div>Priya Nair<span>Senior Art Director</span></div></div></div>
-<div class="eldv_block rv" style="margin-top:110px"><div class="cap">[ Pricing ] <b>Two ways to start</b></div></div>
+<div id="pricing" class="eldv_block rv" style="margin-top:110px;scroll-margin-top:96px"><div class="cap">[ Pricing ] <b>Two ways to start</b></div></div>
 <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
 <div class="price rv" style="margin-top:0">
 <div class="tier"><span class="cap">One-time</span><div class="amt">$1,500</div><div><h3 style="font-size:26px;letter-spacing:-.03em">Launch Sprint</h3></div>
-<ul><li>Your master Brand Twin</li><li>Launch pack of studio statics</li><li>Senior designer review</li></ul><button class="btn ghost" data-open>Start with a sprint</button></div>
+<ul><li>Your master Brand Twin</li><li>Launch pack of studio statics</li><li>Senior designer review</li></ul><button class="btn ghost" data-open>Start a $1,500 pilot</button></div>
 <div class="tier dark"><span class="cap">Monthly</span><div class="amt">$2,500<small>/mo</small></div><div><h3 style="font-size:26px;letter-spacing:-.03em">Weekly Growth Engine</h3></div>
 <ul><li>20 static &amp; motion ads every week</li><li>Meta &amp; TikTok formats</li><li>Dashboard &amp; seasonal campaigns</li></ul><button class="btn" data-open>Start the engine</button></div>
 </div>
@@ -557,14 +562,14 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="eldv_block rv"><div class="cap">[ 06 ] <b>Start</b></div></div>
 <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
 <h2 class="rv" style="margin-top:0">See your product in the studio <em>this <span class="ser">week.</span></em></h2>
-<div class="row rv"><button class="btn lg" data-open>Get 3 Free Custom Studio Ads of Your Product →</button><span>Paste your store URL. No card needed.</span></div>
+<div class="row rv"><button class="btn lg" data-open>Start a $1,500 pilot →</button><span>One product. Studio imagery, static ads &amp; short motion ready to test on Meta.</span></div>
 </div></section>
 
 <footer><div class="wrap">
 <div class="fg">
 <div class="lead">Studio-quality packaging ads, every week.</div>
-<div><h5>Product</h5><ul><li><a href="#proof">Work</a></li><li><a href="#solution">Pricing</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-<div><h5>Company</h5><ul><li><a href="#top">About</a></li><li><a href="mailto:hello@brandtwin.com">Contact</a></li><li><a href="#" data-open>Book a call</a></li></ul></div>
+<div><h5>Product</h5><ul><li><a href="#proof">Work</a></li><li><a href="#how">Process</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+<div><h5>Company</h5><ul><li><a href="#top">About</a></li><li><a href="mailto:hello@brandtwin.com">Contact</a></li><li><a href="#" data-open>Start a pilot</a></li></ul></div>
 <div><h5>Follow</h5><ul><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">X / Twitter</a></li><li><a href="https://github.com/Waqasdevs/brandtwin">GitHub</a></li></ul></div>
 </div>
 <div class="fl">BrandTwin®</div>
@@ -573,10 +578,10 @@ h2 em .ser,h1 em .ser{color:inherit}
 
 <div class="md" id="md"><form class="box" id="f">
 <button type="button" class="x" id="cl">Close</button>
-<div class="cap">[ Free offer ]</div>
-<div id="fb"><h3>Get 3 free studio ads</h3>
-<input name="n" placeholder="Your name" required><input type="email" name="e" placeholder="Email" required><input type="url" name="u" placeholder="Store URL — https://" required>
-<button class="btn" style="width:100%;justify-content:center">Send my 3 free ads</button></div>
+<div class="cap">[ $1,500 Pilot Inquiry ]</div>
+<div id="fb"><h3>Start a pilot</h3>
+<input name="n" placeholder="Your name" required><input type="email" name="e" placeholder="Work email" required><input type="url" name="u" placeholder="Product or store URL — https://" required>
+<button class="btn" style="width:100%;justify-content:center">Request a $1,500 pilot →</button></div>
 </form></div>
 
 <script>
@@ -584,7 +589,7 @@ const md=document.getElementById('md');
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();md.classList.add('on')}));
 document.getElementById('cl').onclick=()=>md.classList.remove('on');
 md.addEventListener('click',e=>{if(e.target===md)md.classList.remove('on')});
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fb').innerHTML='<h3>Thank you.</h3><p style="color:#58585a">We\'ll send your 3 free studio ads within 48 hours.</p>'});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fb').innerHTML='<h3>Pilot request received.</h3><p style="color:#58585a">We\'ll review your product and reply within 1 business day with next steps.</p>'});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>

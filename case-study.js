@@ -21,7 +21,7 @@
         e.preventDefault();
         const fb = document.getElementById('fb');
         if (fb) {
-          fb.innerHTML = '<h3>Thank you.</h3><p style="color:#58585a">We\'ll send your 3 free studio ads within 48 hours.</p>';
+          fb.innerHTML = '<h3>Pilot request received.</h3><p style="color:#58585a">We\'ll review your product and reply within 1 business day with next steps.</p>';
         }
       });
     }
