@@ -141,7 +141,9 @@ footer .lead{font-size:22px;letter-spacing:-.03em;max-width:340px;line-height:1.
 .box input,.box textarea{width:100%;height:52px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:0 16px;font:400 16px 'Inter Tight',sans-serif;margin-bottom:12px;color:var(--ink)}
 .box textarea{height:92px;padding:14px 16px;resize:vertical}
 .box input:focus,.box textarea:focus{outline:2px solid var(--ink);outline-offset:1px}
-.box-note{margin-top:12px;font-size:13px;color:var(--mute);text-align:center}
+.box-note{margin-top:10px;font-size:13px;color:var(--mute);text-align:center}
+.box-alt{display:block;margin-top:14px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:14.5px;font-weight:500;color:var(--ink);text-align:center;transition:border-color .2s,color .2s}
+.box-alt:hover{border-color:var(--accent);color:var(--accent)}
 .box-err{display:none;margin-bottom:12px;padding:12px 14px;border-radius:10px;background:rgba(204,85,0,.1);border:1px solid rgba(204,85,0,.28);color:#8f3200;font-size:14px;line-height:1.4}
 .box-err.on{display:block}
 .box .x{float:right;background:none;border:0;font-size:14px;color:var(--mute);cursor:pointer}
@@ -196,9 +198,8 @@ h2 em .ser,h1 em .ser{color:inherit}
 .sheet-top{display:flex;justify-content:space-between;margin-bottom:28px}
 .team{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:80px;align-items:start}
 .team .quote{font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(30px,3.6vw,52px);line-height:1.08;letter-spacing:-.03em}
-.ppl{border-top:1px solid var(--ink)}
-.ppl div{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);font-size:19px;letter-spacing:-.02em}
-.ppl span{color:var(--mute);font-size:14px}
+.cred{border-top:1px solid var(--ink);padding-top:22px}
+.cred p{font-size:clamp(18px,1.5vw,21px);line-height:1.48;letter-spacing:-.015em;color:#4a4a4c;max-width:520px}
 @media(max-width:900px){.vt{display:none}.stage .frame{width:100%}.stage .mini{position:relative;bottom:auto;width:50%;margin-top:-60px;margin-left:10px}.stage{padding-bottom:60px}.note{display:none}
 .case:nth-child(n){margin-top:0}.idx a{grid-template-columns:40px 1fr}.idx a span:nth-of-type(2),.idx a span:last-child{display:none}.sheet-row{grid-template-columns:1fr 1fr}.sheet{padding:28px 16px}.team{grid-template-columns:1fr}}
 
@@ -372,7 +373,7 @@ h2 em .ser,h1 em .ser{color:inherit}
         <li class="prl_step" data-anm-prl-step>
           <button type="button" class="prl_step_btn">
             <span class="prl_step_num" data-anm-prl-num aria-hidden="true">03</span>
-            <span class="prl_step_title">Senior human polish, in 48 hours</span>
+            <span class="prl_step_title">First concepts in 48 hours, final batch in 5 days</span>
             <span class="prl_step_text">A packaging designer signs off on every asset before it reaches you.</span>
             <span class="prl_step_media" data-anm-prl-media>
               <img src="cosmetics_studio.jpg" alt="Senior human polish on studio packaging shot" loading="lazy" />
@@ -384,7 +385,7 @@ h2 em .ser,h1 em .ser{color:inherit}
   </div>
 </div>
 <div class="team rv"><div class="quote">“The machine does the heavy lifting. A person always has the last look.”</div>
-<div class="ppl"><div>Amira Hale<span>Creative Director</span></div><div>Jonas Weber<span>Packaging Designer</span></div><div>Priya Nair<span>Senior Art Director</span></div></div></div>
+<div class="cred"><p>Led by an exited design agency founder and senior packaging art directors. Every asset is human checked before delivery.</p></div></div>
 <div id="pricing" class="eldv_block rv" style="margin-top:110px;scroll-margin-top:96px"><div class="cap">[ Pricing ] <b>Paid Pilot</b></div></div>
 <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
 <h2 class="rv" style="max-width:1100px;margin-bottom:40px">Start with one <span class="ser">product.</span></h2>
@@ -393,7 +394,7 @@ h2 em .ser,h1 em .ser{color:inherit}
   <span class="cap">Paid Pilot</span>
   <div class="amt">$1,500 <small>· One-time project</small></div>
   <p class="tier-lead">For packaged-goods brands that already have approved packaging and want fresh creative to test on Meta.</p>
-  <p class="tier-note" style="margin-top:auto">We confirm timing after reviewing your product references and artwork. Additional SKUs and formats can be quoted separately.</p>
+  <p class="tier-note" style="margin-top:auto">First concepts in 48 hours, final batch in 5 days once your product references and artwork are confirmed. Additional SKUs and formats can be quoted separately.</p>
   <button class="btn" data-open>Start a pilot</button>
 </div>
 <div class="tier dark">
@@ -540,7 +541,7 @@ h2 em .ser,h1 em .ser{color:inherit}
     </button>
     <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
       <div class="accordion_inner">
-        <p class="accordion_text">We’ll give you a delivery date before you book, once we’ve reviewed your files and confirmed the scope. We’ll also agree on when your team can review the product and creative direction.</p>
+        <p class="accordion_text">First concepts are delivered in 48 hours, with the final creative batch ready in 5 days once we’ve reviewed your files and confirmed the scope. We’ll also agree on when your team can review the product and creative direction.</p>
       </div>
     </div>
   </div>
@@ -601,7 +602,7 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="lead">Studio-quality packaging ads, built from your approved artwork.</div>
 <div><h5>Product</h5><ul><li><a href="#proof">Work</a></li><li><a href="#how">Process</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
 <div><h5>Company</h5><ul><li><a href="#top">About</a></li><li><a href="mailto:hello@brandtwin.com">Contact</a></li><li><a href="#" data-open>Start a pilot</a></li></ul></div>
-<div><h5>Follow</h5><ul><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">X / Twitter</a></li><li><a href="https://github.com/Waqasdevs/brandtwin">GitHub</a></li></ul></div>
+<div><h5>Follow</h5><ul><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">X / Twitter</a></li></ul></div>
 </div>
 <div class="fl">BrandTwin®</div>
 <div class="fb"><span>© 2026 BrandTwin. All rights reserved.</span><span><a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span></div>
@@ -617,6 +618,7 @@ h2 em .ser,h1 em .ser{color:inherit}
 <textarea name="m" placeholder="What are you promoting? (Optional)"></textarea>
 <div class="box-err" id="fe" role="alert">Your inquiry couldn’t be sent. Please try again or email us directly.</div>
 <button class="btn" style="width:100%;justify-content:center">Request a pilot</button>
+<a class="box-alt" href="https://calendly.com/newstart6004/30min" target="_blank" rel="noopener noreferrer">Prefer to talk first? Book a 30-min call →</a>
 <p class="box-note">We’ll use these details to reply about your project.</p></div>
 </form></div>
 
