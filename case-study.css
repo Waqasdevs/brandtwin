@@ -555,7 +555,15 @@ footer .lead { font-size: 22px; letter-spacing: -.03em; max-width: 340px; line-h
   .cs_next_head { flex-direction: column; align-items: flex-start; }
   .eldv_block { margin-bottom: -20px; }
   .eldv_divider { margin-bottom: -8px; }
-  section.cta { padding: 48px 0 88px; }
-  .fg { grid-template-columns: 1fr; }
-  .fb { flex-direction: column; gap: 8px; }
+  section.cta { padding: 48px 0 72px; }
+  .cta h2 { margin: 20px 0 18px; }
+  .cta .cta-lead { font-size: 16px; margin-bottom: 24px; }
+  footer { padding: 56px 0 28px; border-radius: 22px 22px 0 0; }
+  .fg { grid-template-columns: 1fr; gap: 28px; }
+  .fl { margin-top: 48px; }
+  .fb { flex-direction: column; gap: 8px; margin-top: 28px; }
+  .box { padding: 24px 20px; border-radius: 20px; max-height: 92svh; overflow-y: auto; }
+  .box h3 { font-size: 26px; margin: 10px 0 18px; }
+  .box input { height: 46px; font-size: 15px; }
+  .box textarea { height: 78px; font-size: 15px; }
 }

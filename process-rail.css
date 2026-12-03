@@ -210,16 +210,22 @@
   object-fit: cover;
 }
 
-@media (max-width: 767px) {
-  /* phones never stick: the stacked steps are taller than the screen */
+@media (max-width: 900px) {
+  /* phones & tablets never stick: stacked steps flow naturally */
   .prl_stage {
     position: relative;
-    padding: 20px;
+    min-height: 0;
+    padding: 20px 0 0;
   }
 
-  /* the steps stack beside a vertical line JS fits to them */
+  .prl_stage .eldv_divider {
+    height: 52px;
+  }
+
+  /* compact vertical rail on the left so step cards keep full readable width */
   .prl_rail {
-    padding-left: 72px;
+    margin-top: 24px;
+    padding-left: 34px;
     padding-bottom: 0;
   }
 
@@ -232,18 +238,30 @@
     position: absolute;
     top: 0;
     left: 0;
-    width: 72px;
+    width: 24px;
     height: 100%;
   }
 
-  /* equal-height rows: every step holds the room its image needs, so nothing
-     shifts when an image comes in and the bead spacing stays even */
   .prl_steps {
     grid-auto-flow: row;
-    grid-auto-rows: 1fr;
-    row-gap: 48px;
+    grid-auto-rows: auto;
+    row-gap: 36px;
     column-gap: 0;
     margin-top: 0;
+  }
+
+  .prl_step_title {
+    margin-top: 10px;
+    font-size: 21px;
+  }
+
+  .prl_step_text {
+    margin-bottom: 14px;
+    font-size: 14.5px;
+  }
+
+  .prl_step_media {
+    border-radius: 14px;
   }
 }
 

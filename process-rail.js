@@ -441,8 +441,8 @@
     // into ONE matchMedia call, so any change tears down the previous build
     // (GSAP reverts the last callback's return value) before rebuilding.
     const conditions = {
-      isMobile: '(max-width: 767px)',
-      isDesktop: '(min-width: 768px)',
+      isMobile: '(max-width: 900px)',
+      isDesktop: '(min-width: 901px)',
       isReduced: '(prefers-reduced-motion: reduce)',
       isFull: '(prefers-reduced-motion: no-preference)',
     };
