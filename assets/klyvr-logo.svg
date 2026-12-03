@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" fill="none">
+  <rect x="0" y="4" width="40" height="40" rx="10" fill="#1D1D1F"/>
+  <rect x="10" y="13" width="4.5" height="22" rx="1.2" fill="#F2F0EB"/>
+  <path d="M17.5 24L27.2 13H32L22.6 23.6L32.3 35H27.2L17.5 24Z" fill="#F2F0EB"/>
+  <circle cx="29.8" cy="15.2" r="2.2" fill="#CC5500"/>
+  <text x="54" y="33" fill="#1D1D1F" font-family="'Inter Tight', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="500" letter-spacing="-0.04em">Klyvr</text>
+  <text x="122" y="33" fill="#CC5500" font-family="'Inter Tight', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="500" letter-spacing="-0.04em">.art</text>
+</svg>
