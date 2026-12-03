@@ -194,7 +194,8 @@
   outline: none;
 }
 
-.fnb_wrap.is-docked .fnb_logo:focus-visible .fnb_logo_mark {
+.fnb_wrap.is-docked .fnb_logo:focus-visible .fnb_logo_mark,
+.fnb_wrap.is-docked .fnb_logo:focus-visible .fnb_logo_svg {
   outline: 1px solid var(--fnb-ring);
   outline-offset: 2px;
 }
@@ -207,9 +208,11 @@
 
 .fnb_wrap.is-measuring .fnb_logo {
   margin-right: 24px;
+  gap: 0;
 }
 
-.fnb_wrap.is-measuring .fnb_logo_tail {
+.fnb_wrap.is-measuring .fnb_logo_tail,
+.fnb_wrap.is-measuring .fnb_logo:has(.fnb_logo_svg) .fnb_logo_text {
   display: none;
 }
 

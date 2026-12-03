@@ -68,16 +68,19 @@
     // them. The link keeps the full name as its accessible label.
     function splitWordmark() {
       const word = logoText.textContent.trim();
-      const keep = markText && word.indexOf(markText) === 0 ? markText : word.charAt(0);
-      const rest = word.slice(keep.length);
+      const hasSvg = !!logo.querySelector('.fnb_logo_svg');
+      const keep = hasSvg ? '' : (markText && word.indexOf(markText) === 0 ? markText : word.charAt(0));
+      const rest = hasSvg ? word : word.slice(keep.length);
       if (!logo.getAttribute('aria-label')) logo.setAttribute('aria-label', word);
       logoText.setAttribute('aria-hidden', 'true');
       logoText.textContent = '';
 
-      const markEl = document.createElement('span');
-      markEl.className = 'fnb_logo_mark';
-      markEl.textContent = keep;
-      logoText.appendChild(markEl);
+      if (keep) {
+        const markEl = document.createElement('span');
+        markEl.className = 'fnb_logo_mark';
+        markEl.textContent = keep;
+        logoText.appendChild(markEl);
+      }
 
       if (!rest) return null;
       const tail = document.createElement('span');
