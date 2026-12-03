@@ -20,7 +20,9 @@
     // --- 2. Config ---
     const duration = parseFloat(container.dataset.anmDuration || '1.1');
     const easeName = container.dataset.anmEase || 'annnimate';
-    const columns = Math.max(2, Math.min(24, parseInt(container.dataset.anmColumns || '12', 10) || 12));
+    const isCompact = window.innerWidth <= 900;
+    const rawCols = Math.max(2, Math.min(24, parseInt(container.dataset.anmColumns || '12', 10) || 12));
+    const columns = isCompact ? Math.min(rawCols, 6) : rawCols;
     const autoSeconds = parseFloat(container.dataset.anmAuto || '0');
     const dragEnabled = container.dataset.anmDrag !== 'false';
     const charStagger = parseFloat(container.dataset.anmStagger || '0.0125');
@@ -70,8 +72,8 @@
         videoEl.setAttribute('muted', '');
         videoEl.setAttribute('playsinline', '');
         videoEl.setAttribute('loop', '');
-        videoEl.preload = idx < 2 ? 'auto' : 'metadata';
-        videoEl.load();
+        videoEl.preload = idx === 0 ? 'auto' : (isCompact ? 'none' : (idx < 2 ? 'auto' : 'metadata'));
+        if (idx === 0 || !isCompact) videoEl.load();
       }
 
       if (posterSrc) {
@@ -105,6 +107,7 @@
     let reducedMotion = false;
     let stageWidth = 1;
     let stageHeight = 1;
+    let isInView = true;
 
     // --- 5. Helpers ---
 
@@ -263,6 +266,14 @@
 
     function tickVideos() {
       if (!refs) return;
+      if (!isInView) {
+        for (let i = 0; i < slides.length; i++) {
+          if (slides[i].videoEl && !slides[i].videoEl.paused) {
+            slides[i].videoEl.pause();
+          }
+        }
+        return;
+      }
       for (let i = 0; i < slides.length; i++) {
         const slide = slides[i];
         if (!slide.videoEl) continue;
@@ -285,7 +296,7 @@
       const h = stage.clientHeight || 1;
       stageWidth = w;
       stageHeight = h;
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      const dpr = isCompact ? 1 : Math.min(window.devicePixelRatio || 1, 1.5);
       const edges = [];
       for (let c = 0; c <= columns; c++) edges.push(Math.round((c * w) / columns));
 
@@ -760,14 +771,27 @@
     function handleResize() {
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(function () {
+        const nextW = stage.clientWidth || 1;
+        if (Math.abs(nextW - stageWidth) < 2) return;
         layoutStrips();
       }, 150);
     }
     window.addEventListener('resize', handleResize);
 
+    let viewObserver = null;
+    if (typeof IntersectionObserver !== 'undefined') {
+      viewObserver = new IntersectionObserver(function (entries) {
+        const entry = entries[0];
+        isInView = !!entry && entry.isIntersecting;
+        if (isInView) startAuto();
+        else stopAuto();
+      }, { threshold: 0.05 });
+      viewObserver.observe(container);
+    }
+
     function handleVisibility() {
       if (document.hidden) { gsap.globalTimeline.pause(); stopAuto(); }
-      else { gsap.globalTimeline.resume(); startAuto(); }
+      else { gsap.globalTimeline.resume(); if (isInView) startAuto(); }
     }
     document.addEventListener('visibilitychange', handleVisibility);
 
@@ -789,6 +813,7 @@
       kill: function () {
         stopAuto();
         clearTimeout(resumeTimer);
+        if (viewObserver) viewObserver.disconnect();
         gsap.ticker.remove(tickVideos);
         window.removeEventListener('resize', handleResize);
         document.removeEventListener('visibilitychange', handleVisibility);

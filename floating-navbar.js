@@ -14,8 +14,70 @@
 
     if (!bg || !nav || !logo || !logoText || !cta) return null;
 
-    // logo first, CTA last - measure() reads the row's ends from these slots
-    const items = [logo].concat(links, [cta]);
+    // --- 1b. Mobile hamburger button & animated drawer ---
+    let burger = nav.querySelector('.fnb_burger');
+    if (!burger) {
+      burger = document.createElement('button');
+      burger.type = 'button';
+      burger.className = 'fnb_burger';
+      burger.setAttribute('aria-label', 'Toggle menu');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.innerHTML = '<span class="fnb_burger_lines" aria-hidden="true"><span class="fnb_burger_bar"></span><span class="fnb_burger_bar"></span></span>';
+      nav.appendChild(burger);
+    }
+
+    const workHref = (links[0] && links[0].getAttribute('href')) || '#proof';
+    let drawer = document.querySelector('.fnb_drawer');
+    if (!drawer) {
+      drawer = document.createElement('div');
+      drawer.className = 'fnb_drawer';
+      drawer.setAttribute('aria-hidden', 'true');
+      const itemsHtml = links.map(function (a, i) {
+        const num = String(i + 1).padStart(2, '0');
+        return '<li class="fnb_drawer_item"><a class="fnb_drawer_link" href="' + a.getAttribute('href') + '">' + a.textContent.trim() + '<span>' + num + '</span></a></li>';
+      }).join('');
+      drawer.innerHTML =
+        '<ul class="fnb_drawer_list">' + itemsHtml + '</ul>' +
+        '<div class="fnb_drawer_actions">' +
+          '<button type="button" class="fnb_drawer_btn" data-fnb-pilot>Start a $1,500 pilot →</button>' +
+          '<a class="fnb_drawer_sec" href="' + workHref + '">See sample work →</a>' +
+        '</div>';
+      document.body.appendChild(drawer);
+    }
+
+    let menuOpen = false;
+    function setMenuOpen(open) {
+      menuOpen = !!open;
+      header.classList.toggle('is-menu-open', menuOpen);
+      drawer.classList.toggle('is-open', menuOpen);
+      drawer.setAttribute('aria-hidden', menuOpen ? 'false' : 'true');
+      burger.setAttribute('aria-expanded', menuOpen ? 'true' : 'false');
+      document.body.style.overflow = menuOpen ? 'hidden' : '';
+      if (menuOpen) header.classList.remove('is-hidden');
+    }
+
+    burger.addEventListener('click', function () { setMenuOpen(!menuOpen); });
+    drawer.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { setMenuOpen(false); });
+    });
+    const drawerPilotBtn = drawer.querySelector('[data-fnb-pilot]');
+    if (drawerPilotBtn) {
+      drawerPilotBtn.addEventListener('click', function () {
+        setMenuOpen(false);
+        const modal = document.getElementById('md');
+        if (modal) modal.classList.add('on');
+      });
+    }
+    window.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menuOpen) setMenuOpen(false);
+    });
+
+    function getEndEl() {
+      return isShown(cta) ? cta : burger;
+    }
+
+    // logo first, CTA/burger last - measure() reads the row's ends from these slots
+    const items = [logo].concat(links, [cta, burger]);
 
     // --- 2. Config ---
     const threshold = parseFloat(header.dataset.anmDockThreshold || '80');
@@ -118,17 +180,19 @@
         '--fnb-sat': 1,
       });
 
+      const endEl = getEndEl();
       const tops  = items.map(function (el) { return el.getBoundingClientRect().left; });
 
       header.classList.add(MEASURE_CLASS);
       const docks = items.map(function (el) { return el.getBoundingClientRect(); });
-      const ctaH  = cta.offsetHeight;
+      const endH  = endEl.offsetHeight || 36;
+      const endIdx = items.indexOf(endEl);
       header.classList.remove(MEASURE_CLASS);
 
       const rowLeft  = docks[0].left;
-      const rowRight = docks[docks.length - 1].right;
+      const rowRight = docks[endIdx].right;
       const pillW = rowRight - rowLeft + MARK_INSET + PILL_PAD;
-      const pillH = ctaH + PILL_PAD * 2;
+      const pillH = endH + PILL_PAD * 2;
       const pillX = (width - pillW) / 2;
       const shift = pillX + MARK_INSET - rowLeft;
 
@@ -140,6 +204,8 @@
         clipBottom: Math.max(0, bgH - offset - pillH),
         restBottom: restB,
         radius: pillH / 2,
+        endEl: endEl,
+        endIdx: endIdx,
       };
     }
 
@@ -188,9 +254,9 @@
       }
       specs.push(
         {
-          target: cta, at: CONTENT_LAG, dur: duration,
+          target: geo.endEl, at: CONTENT_LAG, dur: duration,
           label: 'Contact rides the right edge', back: 'Contact rides back out',
-          from: { x: 0 }, to: { x: geo.dx[items.length - 1] },
+          from: { x: 0 }, to: { x: geo.dx[geo.endIdx] },
         },
         {
           target: nav, at: CONTENT_LAG, dur: duration * LIFT_SCALE,
@@ -353,9 +419,13 @@
     }
 
     // Past the hide-start section the header hides on scroll down and comes
-    // back on scroll up; the CSS class owns the slide.
+    // back on scroll up; a 16px deadzone prevents mobile touch jitter.
+    let lastHideY = currentScroll();
     function handleHideScroll(self) {
-      if (isSettingUp) return;
+      if (isSettingUp || menuOpen) return;
+      const y = currentScroll();
+      if (Math.abs(y - lastHideY) < 16) return;
+      lastHideY = y;
       header.classList.toggle(HIDDEN_CLASS, self.direction === 1);
     }
 
@@ -464,6 +534,7 @@
 
   waitForGSAP(function () {
     gsap.registerPlugin(ScrollTrigger, CustomEase);
+    ScrollTrigger.config({ ignoreMobileResize: true });
     if (!CustomEase.get('annnimate')) {
       CustomEase.create('annnimate', 'M0,0 C0.3,0.9 0.1,1 1,1');
     }

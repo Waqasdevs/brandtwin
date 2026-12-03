@@ -18,7 +18,7 @@
 :root{--bg:#F2F0EB;--ink:#1D1D1F;--mute:#8A8883;--line:rgba(29,29,31,.12);--card:#FAF9F6;--accent:#CC5500;--r:28px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:'Inter Tight',-apple-system,'Helvetica Neue',Arial,sans-serif;font-weight:400;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font-family:'Inter Tight',-apple-system,'Helvetica Neue',Arial,sans-serif;font-weight:400;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img,video{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1360px;margin:0 auto;padding:0 40px}
@@ -235,23 +235,17 @@ h2 em .ser,h1 em .ser{color:inherit}
 
 /* v4 hero: full-bleed 5-video curtain slider */
 .hero{height:100vh;height:100svh;min-height:660px;padding:0;display:flex;flex-direction:column;background:#101010;color:#FBF6EA}
-.hero>.wrap{flex:1;display:flex;flex-direction:column;width:100%;padding-top:104px;padding-bottom:36px;position:relative;z-index:3;pointer-events:none}
-.hero .cap{color:rgba(251,246,234,.72)}
+.hero>.wrap{flex:1;display:flex;flex-direction:column;width:100%;padding-top:104px;padding-bottom:38px;position:relative;z-index:3;pointer-events:none}
+.hero .cap{color:rgba(251,246,234,.74)}
 .hero .cap b{color:#FBF6EA}
-.hero h1{font-size:clamp(42px,5.6vw,92px);line-height:.98;margin:16px 0 0;max-width:960px;color:#FBF6EA}
+.hero-bottom{margin-top:auto;max-width:560px}
+.hero h1{font-size:clamp(40px,4.6vw,74px);line-height:.98;margin:14px 0 0;color:#FBF6EA}
 .hero h1 .ser{color:#FBF6EA}
 .hero h1 em{color:rgba(251,246,234,.68)}
 .vt{color:rgba(251,246,234,.62);z-index:3;pointer-events:none}
-.hero-low{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
-.hero-low p{font-size:clamp(15px,1.2vw,18px);line-height:1.5;color:rgba(251,246,234,.88);max-width:520px;margin-bottom:24px}
-.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;pointer-events:auto}
-.hero-low .btn{background:#FBF6EA;color:var(--ink);pointer-events:auto}
-.hero-low .btn:hover{background:var(--accent);color:#fff}
-.hero-link{display:inline-flex;align-items:center;height:44px;font-size:15px;font-weight:500;letter-spacing:-.01em;color:rgba(251,246,234,.94);border-bottom:1px solid rgba(251,246,234,.45);transition:color .2s,border-color .2s}
-.hero-link:hover{color:#fff;border-color:#fff}
 .case:nth-child(2),.case:nth-child(3){margin-top:0}
-@media(max-width:900px){.hero{height:100svh;min-height:600px}.hero>.wrap{padding-top:86px;padding-bottom:118px}.hero h1{font-size:clamp(32px,9vw,48px);margin-top:12px}.hero-low{flex-direction:column;align-items:flex-start;gap:14px;margin-top:auto}.hero-low p{font-size:15px;line-height:1.45;margin-bottom:14px}.hero-actions{gap:10px 18px}.hero-low .btn{height:44px;padding:0 18px;font-size:14px}.hero-link{height:40px;font-size:14px}}
-@media(max-height:700px) and (min-width:901px){.hero h1{font-size:clamp(38px,4.8vw,72px)}}
+@media(max-width:900px){.hero{height:100svh;min-height:580px}.hero>.wrap{padding-top:86px;padding-bottom:112px}.hero-bottom{max-width:100%}.hero h1{font-size:clamp(34px,9.2vw,48px);margin-top:10px}}
+@media(max-height:700px) and (min-width:901px){.hero h1{font-size:clamp(34px,4vw,60px)}}
 </style>
 </head>
 <body>
@@ -316,16 +310,9 @@ h2 em .ser,h1 em .ser{color:inherit}
   <span class="vt l">Packaging · Ad Studio</span>
   <span class="vt r">Est. 2026 — Worldwide</span>
   <div class="wrap">
-    <div class="cap rv">[ <b>Creative studio for packaged goods</b> ]</div>
-    <h1 class="rv">Fresh ads for the product you already <span class="ser">sell.</span></h1>
-    <div class="hero-low rv">
-      <div>
-        <p>Klyvr turns your approved packaging into studio imagery, static ads, and short motion for paid social. Start with one product and get a designer-reviewed creative batch ready to test on Meta.</p>
-        <div class="hero-actions">
-          <button class="btn" data-open>Start a $1,500 pilot →</button>
-          <a class="hero-link" href="#proof">See sample work →</a>
-        </div>
-      </div>
+    <div class="hero-bottom rv">
+      <div class="cap">[ <b>Creative studio for packaged goods</b> ]</div>
+      <h1>Fresh ads for the product you already <span class="ser">sell.</span></h1>
     </div>
   </div>
 </header>
