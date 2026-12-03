@@ -99,10 +99,27 @@ section{padding:80px 0}
 .dash aside .logo{color:var(--ink);margin-bottom:24px;font-size:17px}
 .dash aside .on{color:var(--ink)}
 .dash main{padding:28px 32px}
-.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;gap:16px;flex-wrap:wrap}
 .dh h4{font-weight:400;font-size:24px;letter-spacing:-.03em}
-.dg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.dg img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
+.dh h4 span{font-size:13px;color:var(--mute);letter-spacing:0;margin-left:10px}
+.dg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end}
+.dg-card{display:flex;flex-direction:column}
+.dg-media{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:#161513}
+.dg-media img{width:100%;height:100%;object-fit:cover;display:block}
+.dg-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(16,15,13,.62) 0%,rgba(16,15,13,.08) 42%,rgba(16,15,13,0) 65%,rgba(16,15,13,.45) 100%);pointer-events:none}
+.dg-ad-top{position:absolute;left:12px;right:12px;top:12px;z-index:2;color:#FAF9F6}
+.dg-ad-kicker{display:inline-block;font-size:9px;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:999px;background:rgba(250,249,246,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);margin-bottom:6px}
+.dg-ad-hook{font-size:14.5px;line-height:1.15;letter-spacing:-.025em;font-weight:500;text-shadow:0 1px 10px rgba(0,0,0,.28)}
+.dg-ad-sub{font-size:10.5px;line-height:1.25;color:rgba(250,249,246,.82);margin-top:3px}
+.dg-media.is-motion{display:flex;align-items:center;justify-content:center;background:#141311;padding:10px}
+.dg-media.is-motion::after{display:none}
+.dg-reel{position:relative;height:100%;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.dg-reel img{width:100%;height:100%;object-fit:cover;display:block}
+.dg-reel::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(16,15,13,.45) 0%,rgba(16,15,13,.08) 45%,rgba(16,15,13,.55) 100%);pointer-events:none}
+.dg-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:42px;height:42px;border-radius:999px;background:rgba(16,15,13,.48);border:1px solid rgba(250,249,246,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;color:#FAF9F6}
+.dg-play svg{width:13px;height:13px;margin-left:2px;fill:currentColor}
+.dg-reel-cap{position:absolute;left:9px;right:9px;bottom:9px;z-index:2;display:flex;justify-content:space-between;align-items:center;font-size:9.5px;letter-spacing:.04em;color:rgba(250,249,246,.9)}
+@media(max-width:900px){.dh h4 span{display:block;margin:4px 0 0}.dg-ad-top{left:9px;right:9px;top:9px}.dg-ad-kicker{font-size:8px;padding:2px 6px;margin-bottom:4px}.dg-ad-hook{font-size:11.5px;line-height:1.15}.dg-ad-sub{display:none}}
 .dg .it{font-size:12px;color:var(--mute);display:flex;justify-content:space-between;margin-top:8px}
 .dm{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}
 .dm div{border:1px solid var(--line);border-radius:14px;padding:16px}
@@ -473,13 +490,52 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="dash rv">
 <aside><div class="logo">BrandTwin®</div><span class="on">Pilot batch</span><span>Product asset</span><span>Concepts</span><span>Revisions</span><span>Delivery</span></aside>
 <main>
-<div class="dh"><h4>Paid pilot deliverables</h4><span class="btn sm" data-open>Start a pilot</span></div>
+<div class="dh"><h4>Paid pilot deliverables <span>SKU: Calibré Tallow Balm</span></h4><span class="btn sm" data-open>Start a pilot</span></div>
 <div class="dm"><div><strong>04</strong><span>Finished assets (3 JPG + 1 MP4)</span></div><div><strong>02</strong><span>Distinct ad concepts</span></div><div><strong>01</strong><span>Consolidated revision round</span></div></div>
 <div class="dg">
-<div><img src="sauce_studio.jpg" alt=""><div class="it"><span>Static_01 (4:5)</span><span>JPG</span></div></div>
-<div><img src="bakery_studio.jpg" alt=""><div class="it"><span>Static_02 (4:5)</span><span>JPG</span></div></div>
-<div><img src="cosmetics_studio.jpg" alt=""><div class="it"><span>Static_03 (4:5)</span><span>JPG</span></div></div>
-<div><img src="studio_shoot.jpg" alt=""><div class="it"><span>Motion_04 (9:16)</span><span>MP4</span></div></div>
+<div class="dg-card">
+  <div class="dg-media">
+    <img src="assets/work/calibre/05-travertine-jar.jpg" alt="Calibré Tallow Balm static ad concept 1 — ingredient purity" loading="lazy">
+    <div class="dg-ad-top">
+      <span class="dg-ad-kicker">Concept 01 · Purity</span>
+      <div class="dg-ad-hook">Two ingredients.<br>Zero fillers.</div>
+      <div class="dg-ad-sub">Grass-fed tallow &amp; Nilotica shea.</div>
+    </div>
+  </div>
+  <div class="it"><span>Static_01 (4:5)</span><span>JPG</span></div>
+</div>
+<div class="dg-card">
+  <div class="dg-media">
+    <img src="assets/work/calibre/03-skin-editorial.jpg" alt="Calibré Tallow Balm static ad concept 1 — daily skin ritual" loading="lazy">
+    <div class="dg-ad-top">
+      <span class="dg-ad-kicker">Concept 01 · Ritual</span>
+      <div class="dg-ad-hook">Dry skin relief,<br>without fragrance.</div>
+      <div class="dg-ad-sub">Made for face &amp; body.</div>
+    </div>
+  </div>
+  <div class="it"><span>Static_02 (4:5)</span><span>JPG</span></div>
+</div>
+<div class="dg-card">
+  <div class="dg-media">
+    <img src="assets/work/calibre/07-botanical-linen.jpg" alt="Calibré Tallow Balm static ad concept 2 — tactile botanical craft" loading="lazy">
+    <div class="dg-ad-top">
+      <span class="dg-ad-kicker">Concept 02 · Craft</span>
+      <div class="dg-ad-hook">Melts on contact.<br>Locks in moisture.</div>
+      <div class="dg-ad-sub">Small-batch 50g amber glass.</div>
+    </div>
+  </div>
+  <div class="it"><span>Static_03 (4:5)</span><span>JPG</span></div>
+</div>
+<div class="dg-card">
+  <div class="dg-media is-motion">
+    <div class="dg-reel">
+      <img src="assets/work/calibre/04-palm-portrait.jpg" alt="Calibré Tallow Balm 9:16 vertical motion ad preview" loading="lazy">
+      <span class="dg-play" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg></span>
+      <div class="dg-reel-cap"><span>9:16 REEL</span><span>0:12</span></div>
+    </div>
+  </div>
+  <div class="it"><span>Motion_04 (9:16)</span><span>MP4</span></div>
+</div>
 </div></main></div>
 </div></section>
 
