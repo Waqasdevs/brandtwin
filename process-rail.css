@@ -193,6 +193,7 @@
 
 /* the active step's image; its space is reserved so a card never changes height */
 .prl_step_media {
+  position: relative;
   display: block;
   width: 100%;
   margin-top: auto;
@@ -203,7 +204,8 @@
   will-change: transform, opacity;
 }
 
-.prl_step_media img {
+.prl_step_media img,
+.prl_step_media video {
   display: block;
   width: 100%;
   height: 100%;

@@ -233,6 +233,28 @@ h2 em .ser,h1 em .ser{color:inherit}
 .sheet{margin:48px 0 56px;padding:24px 16px;border-radius:20px}.sheet-top{flex-direction:column;gap:4px;margin-bottom:18px}.sheet-row{grid-template-columns:1fr 1fr;gap:12px}.cs{padding:8px}.cs figcaption{font-size:9px;letter-spacing:.04em;margin-top:8px;gap:4px;white-space:nowrap}
 .team{grid-template-columns:1fr;gap:24px;margin-top:48px}.cred p{font-size:16.5px}}
 
+/* dark editorial sections (#problem, #how) */
+.sec-dark{background:var(--ink);color:var(--bg);border-radius:var(--r)}
+.sec-dark .cap{color:#8f8e89}
+.sec-dark .cap b{color:var(--bg)}
+.sec-dark h2 em{color:#9b9a96}
+.sec-dark .ser{color:var(--bg)}
+.sec-dark .cost{border-top-color:rgba(242,240,235,.22)}
+.sec-dark .cost>div+div{border-left-color:rgba(242,240,235,.12)}
+.sec-dark .cost p{color:#a8a7a2}
+.sec-dark .prl_path,.sec-dark .prl_path_ghost{stroke:var(--bg)}
+.sec-dark .prl_bead{background:var(--bg);box-shadow:0 0 0 calc(var(--prl-bead,10px) * .5) var(--ink)}
+.sec-dark .prl_step_num{color:#8f8e89}
+.sec-dark .prl_step_title{color:var(--bg)}
+.sec-dark .prl_step_text{color:#a8a7a2}
+.sec-dark .sheet{background:#262629;border:1px solid rgba(255,255,255,.08)}
+.sec-dark .cs::before,.sec-dark .cs::after,.sec-dark .cs i::before,.sec-dark .cs i::after{border-color:rgba(242,240,235,.45)}
+.sec-dark .cs figcaption{color:#9b9a96}
+.sec-dark .dash{color:var(--ink);border-color:rgba(255,255,255,.12);box-shadow:0 28px 70px rgba(0,0,0,.38)}
+.sec-dark .dash .cap{color:var(--mute)}
+.prl_vid_tag{position:absolute;left:12px;bottom:12px;z-index:2;padding:5px 10px;border-radius:999px;background:rgba(20,20,22,.76);border:1px solid rgba(250,249,246,.22);color:#FAF9F6;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);pointer-events:none}
+@media(max-width:900px){.sec-dark{border-radius:22px}.sec-dark .cost>div{border-bottom-color:rgba(242,240,235,.12)}}
+
 /* v4 hero: full-bleed 5-video curtain slider */
 .hero{height:100vh;height:100svh;min-height:660px;padding:0;display:flex;flex-direction:column;background:#101010;color:#FBF6EA}
 .hero>.wrap{flex:1;display:flex;flex-direction:column;width:100%;padding-top:104px;padding-bottom:38px;position:relative;z-index:3;pointer-events:none}
@@ -336,9 +358,9 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="brands rv"><span>Herb, Roots &amp; Co.</span><span>Asa Cha</span><span>Calibré</span><span>Falohop Library</span><span>Ember &amp; Oak</span></div>
 </div></section>
 
-<section id="problem"><div class="wrap">
+<section id="problem" class="sec-dark"><div class="wrap">
 <div class="eldv_block rv"><div class="cap">[ 02 ] <b>The problem</b></div></div>
-<div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
+<div class="eldv_divider" data-anm-elastic-divider data-anm-color="#F2F0EB" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
 <h2 class="rv" style="max-width:1100px">Your product is great. <em>Your ads are held hostage by bad options.</em></h2>
 <div class="pair rv">
 <div class="frame"><img src="generic_ai.jpg" alt="Generic AI output with warped label"><span class="tag">[ Self-serve AI ]</span></div>
@@ -394,7 +416,8 @@ h2 em .ser,h1 em .ser{color:inherit}
             <span class="prl_step_title">First concepts in 48 hours, final batch in 5 days</span>
             <span class="prl_step_text">A packaging designer signs off on every asset before it reaches you.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <img src="assets/home/solution-03-polish.jpg" alt="Asa Cha ceremonial matcha final art direction sign-off and color check" loading="lazy" />
+              <video src="assets/work/calibre/calibre-lifestyle-film.mp4" poster="hero_tallow_balm_poster.jpg" autoplay muted loop playsinline aria-label="Calibré finished motion ad video"></video>
+              <span class="prl_vid_tag">Calibré · Motion Ad</span>
             </span>
           </button>
         </li>
@@ -429,12 +452,12 @@ h2 em .ser,h1 em .ser{color:inherit}
 </div>
 </div></section>
 
-<section id="how" style="padding-top:0"><div class="wrap">
+<section id="how" class="sec-dark" style="padding-top:0"><div class="wrap">
 <div class="prl_wrap" data-anm-process-rail data-anm-scrub="0.25" data-anm-bead-size="10" data-anm-sticky="true" data-anm-stagger="0.08">
   <div class="prl_stage">
     <div>
       <div class="eldv_block rv"><div class="cap">[ 04 ] <b>Process</b></div></div>
-      <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
+      <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#F2F0EB" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
       <h2 class="rv">From packaging files to finished <span class="ser">ads.</span></h2>
     </div>
     <div class="prl_rail" data-anm-prl-rail>
