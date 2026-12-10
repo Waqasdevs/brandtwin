@@ -39,7 +39,7 @@
       drawer.innerHTML =
         '<ul class="fnb_drawer_list">' + itemsHtml + '</ul>' +
         '<div class="fnb_drawer_actions">' +
-          '<button type="button" class="fnb_drawer_btn" data-fnb-pilot>Start a $1,500 pilot →</button>' +
+          '<button type="button" class="fnb_drawer_btn" data-fnb-pilot>Start a $800 pilot →</button>' +
           '<a class="fnb_drawer_sec" href="' + workHref + '">See sample work →</a>' +
         '</div>';
       document.body.appendChild(drawer);
