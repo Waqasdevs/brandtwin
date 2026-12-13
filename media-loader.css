@@ -1,0 +1,69 @@
+/* Global Shimmer Skeleton Loader (Facebook/Instagram-style pulse sweep)
+   Applies automatically to all rounded image & video containers while loading. */
+
+@keyframes klyvrShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.klyvr-skel {
+  position: relative;
+  overflow: hidden;
+  background-color: #E6E3DC !important;
+}
+
+.sec-dark .klyvr-skel,
+.klyvr-skel.is-dark,
+.dg-media.klyvr-skel,
+.dg-reel.klyvr-skel {
+  background-color: #252528 !important;
+}
+
+.klyvr-skel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    110deg,
+    rgba(255, 255, 255, 0) 20%,
+    rgba(255, 255, 255, 0.55) 50%,
+    rgba(255, 255, 255, 0) 80%
+  );
+  animation: klyvrShimmer 1.35s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  pointer-events: none;
+}
+
+.sec-dark .klyvr-skel::before,
+.klyvr-skel.is-dark::before,
+.dg-media.klyvr-skel::before,
+.dg-reel.klyvr-skel::before {
+  background: linear-gradient(
+    110deg,
+    rgba(255, 255, 255, 0) 20%,
+    rgba(255, 255, 255, 0.12) 50%,
+    rgba(255, 255, 255, 0) 80%
+  );
+}
+
+.klyvr-skel > img,
+.klyvr-skel > video {
+  opacity: 0;
+  transition: opacity 0.38s ease;
+}
+
+.klyvr-skel-done > img,
+.klyvr-skel-done > video {
+  opacity: 1;
+  transition: opacity 0.38s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .klyvr-skel::before {
+    animation: none;
+  }
+}

@@ -137,9 +137,24 @@
       ghosts.set(path, ghost);
     }
 
+    // Ensure desktop sticky tracks always have generous scroll travel beyond the stage height
+    function updateTrackHeight() {
+      if (!current) return;
+      if (!current.isMobile && sticky) {
+        const stage = container.querySelector('.prl_stage');
+        const stageH = stage ? stage.getBoundingClientRect().height : window.innerHeight;
+        const travel = Math.max(Math.round(window.innerHeight * 1.6), 1100);
+        const trackPx = Math.round(Math.max(stageH, window.innerHeight) + travel);
+        container.style.setProperty('--prl-track', trackPx + 'px');
+      } else {
+        container.style.setProperty('--prl-track', 'auto');
+      }
+    }
+
     // Fits the line to the steps and measures where each step sits on it.
     function layout() {
       if (!current) return;
+      updateTrackHeight();
       const path = current.path;
       const svg = path.ownerSVGElement;
       const rr = rail.getBoundingClientRect();
@@ -177,11 +192,11 @@
     }
 
     function stepIndexAt(progress) {
-      // nothing is reached before the page has scrolled into the track, even where
-      // the line starts exactly on the first step (mobile)
-      if (!tl || progress <= 0) return -1;
+      if (!tl) return current && !current.isMobile ? 0 : -1;
+      // On desktop, show Step 1 cleanly when landing at the top of the section (progress <= 0)
+      if (progress <= 0) return current && !current.isMobile ? 0 : -1;
       const t = progress * tl.duration();
-      let idx = -1;
+      let idx = current && !current.isMobile ? 0 : -1;
       steps.forEach(function (s, i) { if (t >= anchorAt(i) - 0.0001) idx = i; });
       return idx;
     }
@@ -401,6 +416,9 @@
     // Lay out again once ScrollTrigger's refresh is done (sizes are final then).
     function onRefreshed() {
       if (current) layout();
+      if (tl && tl.scrollTrigger) {
+        setActive(stepIndexAt(tl.scrollTrigger.progress));
+      }
     }
 
     function onResize() {
@@ -415,6 +433,7 @@
 
     container.addEventListener('click', onClick);
     window.addEventListener('resize', onResize);
+    window.addEventListener('load', relayout, { once: true });
     ScrollTrigger.addEventListener('refresh', onRefreshed);
     document.addEventListener('visibilitychange', onVisibility);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(relayout);
@@ -455,8 +474,6 @@
       reduced = !!context.conditions.isReduced;
 
       current = { isMobile: isMobile, path: pathFor(isMobile), pts: [] };
-      // the track only grows tall where the stage sticks
-      container.style.setProperty('--prl-track', !isMobile && sticky ? (100 + TRACK_VH) + 'vh' : 'auto');
       layout();
 
       if (disabled) {
@@ -464,9 +481,11 @@
       } else if (reduced) {
         parkRest();
         tl = buildReduced();
+        setActive(stepIndexAt(tl && tl.scrollTrigger ? tl.scrollTrigger.progress : 0));
       } else {
         parkRest();
         tl = buildTimeline();
+        setActive(stepIndexAt(tl && tl.scrollTrigger ? tl.scrollTrigger.progress : 0));
       }
 
       return function () {
@@ -490,6 +509,7 @@
         clearTimeout(resizeTimer);
         container.removeEventListener('click', onClick);
         window.removeEventListener('resize', onResize);
+        window.removeEventListener('load', relayout);
         ScrollTrigger.removeEventListener('refresh', onRefreshed);
         document.removeEventListener('visibilitychange', onVisibility);
         mm.revert();
