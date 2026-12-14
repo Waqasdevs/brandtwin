@@ -47,6 +47,37 @@ export default async function handler(req, res) {
         console.error('Resend error:', errText);
         return res.status(502).json({ error: 'Email delivery failed' });
       }
+
+      // Send instant confirmation auto-reply to the founder (non-blocking if it fails)
+      const firstName = name.split(/\s+/)[0] || 'there';
+      await fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${process.env.RESEND_API_KEY}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          from: fromAddress,
+          to: [email],
+          reply_to: 'waqas@klyvr.art',
+          subject: 'We received your Klyvr pilot inquiry',
+          text: [
+            `Hi ${firstName},`,
+            '',
+            `Thanks for sending over ${productUrl}.`,
+            '',
+            'We’re reviewing your product page and packaging now, and we’ll reply within 24 hours with next steps, the files we’d need, and an estimated timeline.',
+            '',
+            'Prefer to talk first? Book a 30-minute call directly here:',
+            'https://calendly.com/newstart6004/30min',
+            '',
+            'Best,',
+            'Waqas — Klyvr',
+            'https://www.klyvr.art',
+          ].join('\n'),
+        }),
+      }).catch((e) => console.warn('Auto-reply warning:', e));
+
       return res.status(200).json({ ok: true, provider: 'resend' });
     }
 

@@ -213,6 +213,7 @@
         return res.json();
       })
       .then(function () {
+        if (window.klyvrTrack) window.klyvrTrack('pilot_submitted');
         var firstName = nameVal.split(/\s+/)[0];
         var greeting = firstName ? 'Thanks for reaching out, ' + firstName.replace(/[<>&"]/g, '') + '.' : 'Thanks for reaching out.';
         submitted = true;
@@ -255,7 +256,10 @@
         nextBtn.addEventListener('click', function (e) {
           if (current < STEPS.length - 1) {
             e.preventDefault();
-            if (validateStep(current)) showStep(current + 1, false);
+            if (validateStep(current)) {
+              if (window.klyvrTrack) window.klyvrTrack('pilot_step_completed', { step: current + 1 });
+              showStep(current + 1, false);
+            }
           }
         });
       }
@@ -272,6 +276,7 @@
     function openModal() {
       if (submitted) buildMarkup();
       md.classList.add('on');
+      if (window.klyvrTrack) window.klyvrTrack('pilot_modal_opened', { page: window.location.pathname });
       var field = getField(current);
       if (field) setTimeout(function () { field.focus(); }, 80);
     }
