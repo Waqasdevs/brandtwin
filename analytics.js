@@ -1,6 +1,18 @@
 (function () {
   'use strict';
 
+  var GA_ID = 'G-30FEV24ES7';
+  window.dataLayer = window.dataLayer || [];
+  if (typeof window.gtag !== 'function') {
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+    var gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(gaScript);
+  }
+
   function track(name, props) {
     try {
       if (typeof window.va === 'function') {
