@@ -20,7 +20,7 @@ export default async function handler(req, res) {
 
     // 1. Primary: Resend (if RESEND_API_KEY is configured in Vercel Environment Variables)
     if (process.env.RESEND_API_KEY) {
-      const fromAddress = process.env.RESEND_FROM || 'Klyvr Pilot <onboarding@resend.dev>';
+      const fromAddress = process.env.RESEND_FROM || 'Klyvr Pilot <noreply@klyvr.art>';
       const resendRes = await fetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: {
