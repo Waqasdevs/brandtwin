@@ -1,42 +1,6 @@
 (function () {
   'use strict';
 
-  // Modal & form wiring
-  const md = document.getElementById('md');
-  if (md) {
-    document.querySelectorAll('[data-open]').forEach(function (btn) {
-      btn.addEventListener('click', function (e) {
-        e.preventDefault();
-        md.classList.add('on');
-      });
-    });
-    const cl = document.getElementById('cl');
-    if (cl) cl.onclick = function () { md.classList.remove('on'); };
-    md.addEventListener('click', function (e) {
-      if (e.target === md) md.classList.remove('on');
-    });
-    const form = document.getElementById('f');
-    const fe = document.getElementById('fe');
-    if (form) {
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        if (fe) fe.classList.remove('on');
-        try {
-          if (!form.checkValidity()) {
-            if (fe) fe.classList.add('on');
-            return;
-          }
-          const fb = document.getElementById('fb');
-          if (fb) {
-            fb.innerHTML = '<h3>Request received.</h3><p style="color:#58585a;line-height:1.5">Thanks for reaching out. We’ll review your product and reply by email with next steps.</p>';
-          }
-        } catch (_) {
-          if (fe) fe.classList.add('on');
-        }
-      });
-    }
-  }
-
   // Collapsible "More info" drawers (Branded Agency style)
   function initMoreInfo() {
     const collapsedHeight = window.innerWidth <= 900 ? 290 : 260;

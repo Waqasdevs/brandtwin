@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="media-loader.css">
 <link rel="stylesheet" href="curtain-slider.css">
 <link rel="stylesheet" href="accordion.css">
+<link rel="stylesheet" href="pilot-form.css">
 <style>
 :root{--bg:#F2F0EB;--ink:#1D1D1F;--mute:#8A8883;--line:rgba(29,29,31,.12);--card:#FAF9F6;--accent:#CC5500;--r:28px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -707,18 +708,6 @@ h2 em .ser,h1 em .ser{color:inherit}
 </form></div>
 
 <script>
-const md=document.getElementById('md'),form=document.getElementById('f'),fe=document.getElementById('fe');
-document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();md.classList.add('on')}));
-document.getElementById('cl').onclick=()=>md.classList.remove('on');
-md.addEventListener('click',e=>{if(e.target===md)md.classList.remove('on')});
-form.addEventListener('submit',e=>{
-  e.preventDefault();
-  fe.classList.remove('on');
-  try{
-    if(!form.checkValidity()){fe.classList.add('on');return}
-    document.getElementById('fb').innerHTML='<h3>Request received.</h3><p style="color:#58585a;line-height:1.5">Thanks for reaching out. We’ll review your product and reply by email with next steps.</p>';
-  }catch(_){fe.classList.add('on')}
-});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>
@@ -734,5 +723,6 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 <script src="media-loader.js"></script>
 <script src="curtain-slider.js"></script>
 <script src="accordion.js"></script>
+<script src="pilot-form.js"></script>
 </body>
 </html>
