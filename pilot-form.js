@@ -194,7 +194,7 @@
         nextBtn.textContent = 'Sending...';
       }
 
-      fetch('https://formsubmit.co/ajax/waqas@klyvr.art', {
+      fetch('/api/pilot', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -203,12 +203,9 @@
         body: JSON.stringify({
           name: nameVal,
           email: emailVal,
-          _replyto: emailVal,
           product_url: urlVal,
           notes: notesVal,
-          page: window.location.href,
-          _subject: 'New Klyvr Pilot Inquiry — ' + nameVal,
-          _template: 'table'
+          page: window.location.href
         })
       })
       .then(function (res) {
