@@ -174,16 +174,49 @@
 
     function submitPilot() {
       var errEl = document.getElementById('fe');
+      var nextBtn = document.getElementById('pfNext');
       if (errEl) errEl.classList.remove('on');
-      try {
-        for (var i = 0; i < STEPS.length; i++) {
-          if (!validateStep(i)) {
-            showStep(i, i < current);
-            return;
-          }
+
+      for (var i = 0; i < STEPS.length; i++) {
+        if (!validateStep(i)) {
+          showStep(i, i < current);
+          return;
         }
-        var nameField = getField(0);
-        var firstName = nameField ? nameField.value.trim().split(/\s+/)[0] : '';
+      }
+
+      var nameVal = (getField(0) && getField(0).value.trim()) || '';
+      var emailVal = (getField(1) && getField(1).value.trim()) || '';
+      var urlVal = (getField(2) && getField(2).value.trim()) || '';
+      var notesVal = (getField(3) && getField(3).value.trim()) || '(none)';
+
+      if (nextBtn) {
+        nextBtn.disabled = true;
+        nextBtn.textContent = 'Sending...';
+      }
+
+      fetch('https://formsubmit.co/ajax/waqas@klyvr.art', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name: nameVal,
+          email: emailVal,
+          _replyto: emailVal,
+          product_url: urlVal,
+          notes: notesVal,
+          page: window.location.href,
+          _subject: 'New Klyvr Pilot Inquiry — ' + nameVal,
+          _template: 'table'
+        })
+      })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function () {
+        var firstName = nameVal.split(/\s+/)[0];
         var greeting = firstName ? 'Thanks for reaching out, ' + firstName.replace(/[<>&"]/g, '') + '.' : 'Thanks for reaching out.';
         submitted = true;
         var fb = document.getElementById('fb');
@@ -197,12 +230,17 @@
           var doneBtn = document.getElementById('pfDone');
           if (doneBtn) doneBtn.addEventListener('click', closeModal);
         }
-      } catch (_) {
+      })
+      .catch(function () {
+        if (nextBtn) {
+          nextBtn.disabled = false;
+          nextBtn.textContent = 'Request a pilot';
+        }
         if (errEl) {
-          errEl.textContent = 'Your inquiry couldn’t be sent. Please try again or email us directly.';
+          errEl.textContent = 'Your inquiry couldn’t be sent. Please try again or email us directly at waqas@klyvr.art.';
           errEl.classList.add('on');
         }
-      }
+      });
     }
 
     function bindControls() {
