@@ -1,4 +1,78 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes
 
 Sitemap: https://www.klyvr.art/sitemap.xml

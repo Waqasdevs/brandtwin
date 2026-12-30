@@ -1,4 +1,89 @@
 {
   "version": 2,
-  "cleanUrls": true
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/index.md"
+    },
+    {
+      "source": "/cpg-meta-ads",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/cpg-meta-ads.md"
+    },
+    {
+      "source": "/dieline-to-3d-photography",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/dieline-to-3d-photography.md"
+    },
+    {
+      "source": "/work/herb-roots-co",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/work/herb-roots-co.md"
+    },
+    {
+      "source": "/work/asa-cha",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/work/asa-cha.md"
+    },
+    {
+      "source": "/work/calibre",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/work/calibre.md"
+    },
+    {
+      "source": "/work/story-book",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/work/story-book.md"
+    },
+    {
+      "source": "/work/dip-n-drip",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/work/dip-n-drip.md"
+    },
+    {
+      "source": "/privacy",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/privacy.md"
+    },
+    {
+      "source": "/terms",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/md/terms.md"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/((?!assets/|md/|api/).*)",
+      "headers": [
+        { "key": "Vary", "value": "Accept" },
+        { "key": "Link", "value": "</llms.txt>; rel=\"llms-txt\", </sitemap.xml>; rel=\"sitemap\"" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/md/(.*)",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Vary", "value": "Accept" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    },
+    {
+      "source": "/llms(.*)\\.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)\\.(webp|jpg|jpeg|png|svg|gif|mp4)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
 }

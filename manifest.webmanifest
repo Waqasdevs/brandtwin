@@ -1,0 +1,24 @@
+{
+  "name": "Klyvr Studio",
+  "short_name": "Klyvr",
+  "description": "Creative studio turning approved CPG packaging dielines into studio imagery, 4:5 Meta static ads, and 9:16 motion reels.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F2F0EB",
+  "theme_color": "#F2F0EB",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

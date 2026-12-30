@@ -1,11 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.klyvr.art/</loc><priority>1.0</priority></url>
-  <url><loc>https://www.klyvr.art/work/herb-roots-co</loc><priority>0.8</priority></url>
-  <url><loc>https://www.klyvr.art/work/asa-cha</loc><priority>0.8</priority></url>
-  <url><loc>https://www.klyvr.art/work/calibre</loc><priority>0.8</priority></url>
-  <url><loc>https://www.klyvr.art/work/story-book</loc><priority>0.8</priority></url>
-  <url><loc>https://www.klyvr.art/work/dip-n-drip</loc><priority>0.8</priority></url>
-  <url><loc>https://www.klyvr.art/privacy</loc><priority>0.3</priority></url>
-  <url><loc>https://www.klyvr.art/terms</loc><priority>0.3</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.klyvr.art/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/herb-roots/01-spice-flatlay.jpg</image:loc>
+      <image:title>Herb, Roots &amp; Co. herbal cider pouch studio flatlay</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/asa-cha/03-tin-in-hands.jpg</image:loc>
+      <image:title>Asa Cha Ceremonial Matcha tin studio shot</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/calibre/07-botanical-linen.jpg</image:loc>
+      <image:title>Calibré Botanical Tallow Balm amber jar on organic linen</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.klyvr.art/cpg-meta-ads</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/herb-roots/01-spice-flatlay.jpg</image:loc>
+      <image:title>CPG Meta ad creative produced from packaging dieline</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.klyvr.art/dieline-to-3d-photography</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/asa-cha/05-concept01-dieline.jpg</image:loc>
+      <image:title>Asa Cha flat carton and tin packaging dieline</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/asa-cha/06-concept01-mockup.jpg</image:loc>
+      <image:title>Asa Cha 3D box and tin studio mockup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/calibre/05-travertine-jar.jpg</image:loc>
+      <image:title>Calibré amber glass tallow balm jar on travertine</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.klyvr.art/work/herb-roots-co</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/herb-roots/01-spice-flatlay.jpg</image:loc>
+      <image:title>Herb, Roots &amp; Co. spice flatlay</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/herb-roots/05-pouch-dieline.jpg</image:loc>
+      <image:title>Herb, Roots &amp; Co. pouch dieline artwork</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.klyvr.art/work/asa-cha</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/asa-cha/01-whisking-ritual.jpg</image:loc>
+      <image:title>Asa Cha ceremonial matcha whisking ritual</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/asa-cha/03-tin-in-hands.jpg</image:loc>
+      <image:title>Asa Cha ceremonial matcha tin in hands</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.klyvr.art/work/calibre</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/calibre/07-botanical-linen.jpg</image:loc>
+      <image:title>Calibré Botanical Tallow Balm on linen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/calibre/05-travertine-jar.jpg</image:loc>
+      <image:title>Calibré amber glass jar on travertine</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.klyvr.art/work/story-book</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/story-book/og-story-book.jpg</image:loc>
+      <image:title>Falohop Library The Coco-Nuts bilingual story book</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.klyvr.art/work/dip-n-drip</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/dip-n-drip/09-burger-bliss.jpg</image:loc>
+      <image:title>Dip N Drip fast-food packaging and burger campaign</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.klyvr.art/assets/work/dip-n-drip/01-hero-cover.jpg</image:loc>
+      <image:title>Dip N Drip brand identity cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.klyvr.art/privacy</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.klyvr.art/terms</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

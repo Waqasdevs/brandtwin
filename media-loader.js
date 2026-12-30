@@ -17,13 +17,17 @@
       if (el.closest('.cs_slides')) return;
 
       var host = el.parentElement;
+      if (host && host.tagName === 'PICTURE') {
+        host = host.parentElement;
+      }
       if (!host) return;
       // Avoid overriding .cs corner-frame pseudo-elements; wrap if needed
       if (host.classList.contains('cs')) {
         var wrap = document.createElement('div');
         wrap.style.cssText = 'position:relative;border-radius:4px;overflow:hidden;aspect-ratio:1;width:100%';
-        host.insertBefore(wrap, el);
-        wrap.appendChild(el);
+        var targetNode = el.parentElement && el.parentElement.tagName === 'PICTURE' ? el.parentElement : el;
+        host.insertBefore(wrap, targetNode);
+        wrap.appendChild(targetNode);
         host = wrap;
       }
 

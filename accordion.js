@@ -5,11 +5,50 @@ if (typeof gsap !== "undefined" && typeof SplitText !== "undefined") {
 }
 
 function initAccordion() {
-  // Skip if reduced motion is preferred
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
   const sections = document.querySelectorAll("[data-anm-accordion]");
   if (!sections.length) return;
+
+  // Accessible non-animated fallback when reduced motion is preferred
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    sections.forEach((section) => {
+      const allowMultiple = section.getAttribute("data-anm-allow-multiple") === "true";
+      const items = section.querySelectorAll("[data-anm-accordion-item]");
+      items.forEach((item) => {
+        const trigger = item.querySelector("[data-anm-accordion-trigger]");
+        const content = item.querySelector("[data-anm-accordion-content]");
+        const vBar = item.querySelector("[data-anm-accordion-icon-vertical]");
+        if (!trigger || !content) return;
+        let isOpen = item.getAttribute("data-anm-open") === "true";
+        const applyState = () => {
+          content.style.height = isOpen ? "auto" : "0px";
+          content.style.overflow = "hidden";
+          content.setAttribute("aria-hidden", isOpen ? "false" : "true");
+          trigger.setAttribute("aria-expanded", String(isOpen));
+          if (vBar) vBar.style.opacity = isOpen ? "0" : "1";
+        };
+        applyState();
+        trigger.addEventListener("click", () => {
+          if (!isOpen && !allowMultiple) {
+            items.forEach((other) => {
+              if (other === item) return;
+              const oT = other.querySelector("[data-anm-accordion-trigger]");
+              const oC = other.querySelector("[data-anm-accordion-content]");
+              const oV = other.querySelector("[data-anm-accordion-icon-vertical]");
+              if (oT && oC && oT.getAttribute("aria-expanded") === "true") {
+                oC.style.height = "0px";
+                oC.setAttribute("aria-hidden", "true");
+                oT.setAttribute("aria-expanded", "false");
+                if (oV) oV.style.opacity = "1";
+              }
+            });
+          }
+          isOpen = trigger.getAttribute("aria-expanded") !== "true";
+          applyState();
+        });
+      });
+    });
+    return;
+  }
 
   // Default configuration
   const defaults = {

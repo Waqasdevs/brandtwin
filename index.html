@@ -3,35 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="assets/klyvr-favicon.svg">
-<title>Klyvr — Creative Studio for Packaged Goods</title>
-<meta name="description" content="Klyvr turns your approved packaging into studio imagery, static ads, and short motion for paid social. Start with one product for $800.">
+<meta name="theme-color" content="#F2F0EB">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="icon" type="image/svg+xml" href="/assets/klyvr-favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<title>Klyvr — CPG Ad Creative &amp; Packaging Render Studio | Dieline to Meta Ads</title>
+<meta name="description" content="Klyvr turns approved CPG packaging dielines into 100% label-accurate studio imagery, 4:5 Meta static ads, and 9:16 motion reels in 5 days—without a photoshoot. Start with an $800 1-SKU pilot.">
 <link rel="canonical" href="https://www.klyvr.art/">
+<link rel="alternate" type="text/markdown" href="/md/index.md">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Klyvr®">
 <meta property="og:title" content="Klyvr — Fresh ads for the product you already sell.">
-<meta property="og:description" content="Turn your approved packaging into studio imagery, static ads, and short motion for paid social—without a traditional shoot.">
+<meta property="og:description" content="Turn approved packaging dielines into 100% label-accurate studio imagery, 4:5 static ads, and 9:16 motion for paid social—without a photoshoot.">
 <meta property="og:url" content="https://www.klyvr.art/">
 <meta property="og:image" content="https://www.klyvr.art/assets/work/herb-roots/01-spice-flatlay.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1072">
+<meta property="og:image:alt" content="Herb, Roots &amp; Co. herbal cider pouch studio flatlay produced by Klyvr from packaging dieline">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Klyvr — Fresh ads for the product you already sell.">
-<meta name="twitter:description" content="Turn your approved packaging into studio imagery, static ads, and short motion for paid social.">
+<meta name="twitter:description" content="Turn approved packaging dielines into 100% label-accurate studio imagery, 4:5 static ads, and 9:16 motion for paid social—without a photoshoot.">
 <meta name="twitter:image" content="https://www.klyvr.art/assets/work/herb-roots/01-spice-flatlay.jpg">
+<meta name="twitter:image:alt" content="Herb, Roots &amp; Co. herbal cider pouch studio flatlay produced by Klyvr from packaging dieline">
+<link rel="preload" as="image" href="/hero_herbal_cider_poster.webp" type="image/webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="floating-navbar.css">
-<link rel="stylesheet" href="elastic-divider.css">
-<link rel="stylesheet" href="process-rail.css">
-<link rel="stylesheet" href="media-loader.css">
-<link rel="stylesheet" href="curtain-slider.css">
-<link rel="stylesheet" href="accordion.css">
-<link rel="stylesheet" href="pilot-form.css">
+<link rel="stylesheet" href="/floating-navbar.css">
+<link rel="stylesheet" href="/elastic-divider.css">
+<link rel="stylesheet" href="/process-rail.css">
+<link rel="stylesheet" href="/media-loader.css">
+<link rel="stylesheet" href="/curtain-slider.css">
+<link rel="stylesheet" href="/accordion.css">
+<link rel="stylesheet" href="/pilot-form.css">
 <style>
 :root{--bg:#F2F0EB;--ink:#1D1D1F;--mute:#8A8883;--line:rgba(29,29,31,.12);--card:#FAF9F6;--accent:#CC5500;--r:28px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font-family:'Inter Tight',-apple-system,'Helvetica Neue',Arial,sans-serif;font-weight:400;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
-img,video{display:block;max-width:100%}
+img,video{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1360px;margin:0 auto;padding:0 40px}
 .cap{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);font-weight:400}
@@ -110,10 +120,10 @@ section{padding:80px 0}
 .step h3{font-size:30px;letter-spacing:-.03em;margin:32px 0 14px}
 .step p{color:#58585a;max-width:360px}
 .dash{border-radius:var(--r);background:var(--card);border:1px solid var(--line);overflow:hidden;display:grid;grid-template-columns:220px 1fr;min-height:520px}
-.dash aside{border-right:1px solid var(--line);padding:28px 24px;font-size:14px;display:flex;flex-direction:column;gap:14px;color:var(--mute)}
-.dash aside .logo{color:var(--ink);margin-bottom:24px;font-size:17px}
-.dash aside .on{color:var(--ink)}
-.dash main{padding:28px 32px}
+.dash .dash-aside{border-right:1px solid var(--line);padding:28px 24px;font-size:14px;display:flex;flex-direction:column;gap:14px;color:var(--mute)}
+.dash .dash-aside .logo{color:var(--ink);margin-bottom:24px;font-size:17px}
+.dash .dash-aside .on{color:var(--ink)}
+.dash .dash-main{padding:28px 32px}
 .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;gap:16px;flex-wrap:wrap}
 .dh h4{font-weight:400;font-size:24px;letter-spacing:-.03em}
 .dh h4 span{font-size:13px;color:var(--mute);letter-spacing:0;margin-left:10px}
@@ -160,7 +170,7 @@ details p{margin-top:16px;color:#58585a;max-width:620px;font-size:16.5px}
 footer{background:var(--ink);color:var(--bg);padding:90px 0 36px;border-radius:var(--r) var(--r) 0 0}
 .fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
 .fl{font-size:clamp(60px,12vw,190px);letter-spacing:-.06em;line-height:.9;margin-top:90px;font-weight:400}
-footer h5{font-weight:400;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#85847f;margin-bottom:18px}
+footer h5,footer .ft-h{font-weight:400;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#85847f;margin-bottom:18px}
 footer ul{list-style:none;display:grid;gap:10px;font-size:15px}
 footer a:hover{color:var(--accent)}
 footer .lead{font-size:22px;letter-spacing:-.03em;max-width:340px;line-height:1.25}
@@ -186,7 +196,7 @@ section.cta{padding-bottom:130px}
 .eldv_block{margin-bottom:-28px}
 .eldv_divider{margin-bottom:-12px}
 .faq-grid details:first-child{border-top:0;padding-top:6px}
-@media(prefers-reduced-motion:reduce){.rv{opacity:0;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media(max-width:900px){
 .wrap{padding:0 20px}section{padding:48px 0}section.cta{padding-bottom:72px}.links{display:none}
 .eldv_block{margin-bottom:-20px}.eldv_divider{margin-bottom:-8px}
@@ -197,7 +207,7 @@ section.cta{padding-bottom:130px}
 .cases{gap:20px;margin-top:28px}.case .frame{aspect-ratio:16/10;border-radius:18px}.case .ph{padding:12px 2px;font-size:14px}.case .num{font-size:22px}
 .brands{margin-top:36px;padding-top:20px;gap:12px 18px;font-size:17px}
 .tier{padding:24px 20px;min-height:auto;gap:18px;border-radius:20px}.tier .amt{font-size:48px;gap:8px}.tier .amt small{font-size:15px}.tier-lead{font-size:15.5px}.tier li{padding:11px 0;font-size:14.5px}
-.dash{grid-template-columns:1fr;min-height:auto;border-radius:20px}.dash aside{display:none}.dash main{padding:20px 16px}.dh{margin-bottom:18px}.dh h4{font-size:20px}
+.dash{grid-template-columns:1fr;min-height:auto;border-radius:20px}.dash .dash-aside{display:none}.dash .dash-main{padding:20px 16px}.dh{margin-bottom:18px}.dh h4{font-size:20px}
 .dm{grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}.dm div{padding:12px 10px;border-radius:12px}.dm strong{font-size:24px}.dm span{font-size:10.5px;line-height:1.3;display:block;margin-top:2px}
 .dg{grid-template-columns:1fr 1fr;gap:10px}.dg .it{font-size:10.5px;margin-top:6px}
 .cta h2{margin:20px 0 18px}.cta .cta-lead{font-size:16px;margin-bottom:24px}.cta .row{gap:14px}.btn.lg{height:52px;padding:0 24px;font-size:15.5px}
@@ -235,7 +245,7 @@ h2 em .ser,h1 em .ser{color:inherit}
 .cs::before,.cs::after,.cs i::before,.cs i::after{content:"";position:absolute;width:12px;height:12px;border:0 solid var(--ink)}
 .cs::before{left:0;top:0;border-width:1px 0 0 1px}.cs::after{right:0;top:0;border-width:1px 1px 0 0}
 .cs i::before{left:0;bottom:0;border-width:0 0 1px 1px}.cs i::after{right:0;bottom:0;border-width:0 1px 1px 0}
-.cs img{aspect-ratio:1;object-fit:cover;width:100%;border-radius:4px}
+.cs img{aspect-ratio:1;object-fit:cover;width:100%;height:100%;border-radius:4px}
 .cs figcaption{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:10px}
 .sheet-top{display:flex;justify-content:space-between;margin-bottom:28px}
 .team{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:80px;align-items:start}
@@ -282,9 +292,236 @@ h2 em .ser,h1 em .ser{color:inherit}
 .case:nth-child(2),.case:nth-child(3){margin-top:0}
 @media(max-width:900px){.hero{height:100svh;min-height:580px}.hero>.wrap{padding-top:86px;padding-bottom:112px}.hero-bottom{max-width:100%}.hero h1{font-size:clamp(34px,9.2vw,48px);margin-top:10px}}
 @media(max-height:700px) and (min-width:901px){.hero h1{font-size:clamp(34px,4vw,60px)}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.svc-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.svc-link{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;color:var(--ink);transition:border-color .2s,color .2s}
+.svc-link:hover{border-color:var(--accent);color:var(--accent)}
+
 </style>
+<noscript><style>.rv,[data-cs-reveal]{opacity:1!important;transform:none!important}.accordion_content{height:auto!important;overflow:visible!important}.cs_media_curtain{display:none!important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.klyvr.art/#organization",
+      "additionalType": "https://schema.org/Organization",
+      "name": "Klyvr",
+      "legalName": "Klyvr Studio",
+      "url": "https://www.klyvr.art/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.klyvr.art/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://www.klyvr.art/assets/work/herb-roots/01-spice-flatlay.jpg",
+      "description": "Creative studio turning approved CPG packaging dielines into 100% label-accurate studio imagery, 4:5 Meta static ads, and 9:16 vertical motion reels without a traditional photoshoot.",
+      "email": "waqas@klyvr.art",
+      "foundingDate": "2026",
+      "areaServed": "Worldwide",
+      "priceRange": "$$",
+      "knowsAbout": [
+        "CPG paid social creative",
+        "Meta static and motion ads",
+        "Packaging dieline to 3D product photography",
+        "Digital twin packaging renders",
+        "Beverage and botanical skincare product photography"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "waqas@klyvr.art",
+        "url": "https://calendly.com/newstart6004/30min",
+        "availableLanguage": [
+          "en"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.klyvr.art/#website",
+      "name": "Klyvr",
+      "alternateName": "Klyvr Studio",
+      "url": "https://www.klyvr.art/",
+      "publisher": {
+        "@id": "https://www.klyvr.art/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.klyvr.art/#webpage",
+      "url": "https://www.klyvr.art/",
+      "name": "Klyvr — CPG Ad Creative & Packaging Render Studio | Dieline to Meta Ads",
+      "description": "Klyvr turns approved CPG packaging dielines into 100% label-accurate studio imagery, 4:5 Meta static ads, and 9:16 motion reels in 5 days—without a photoshoot. Start with an $800 1-SKU pilot.",
+      "isPartOf": {
+        "@id": "https://www.klyvr.art/#website"
+      },
+      "about": {
+        "@id": "https://www.klyvr.art/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.klyvr.art/assets/work/herb-roots/01-spice-flatlay.jpg",
+        "width": 1920,
+        "height": 1072
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.klyvr.art/#paid-pilot",
+      "name": "Klyvr $800 Single-SKU Paid Pilot",
+      "serviceType": "CPG Paid Social Ad Creative & 3D Packaging Rendering",
+      "provider": {
+        "@id": "https://www.klyvr.art/#organization"
+      },
+      "areaServed": "Worldwide",
+      "description": "One-time single-SKU pilot turning approved packaging artwork into a reusable digital product asset, two distinct ad concepts with hooks and copy, three 4:5 Meta static ads (JPG), and one 9:16 vertical motion ad (MP4). First concepts in 48 hours; final batch in 5 days.",
+      "url": "https://www.klyvr.art/#pricing",
+      "offers": {
+        "@type": "Offer",
+        "price": "800",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.klyvr.art/#pricing",
+        "seller": {
+          "@id": "https://www.klyvr.art/#organization"
+        }
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.klyvr.art/#case-studies",
+      "name": "Klyvr Featured Case Studies",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Herb, Roots & Co.",
+          "url": "https://www.klyvr.art/work/herb-roots-co"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Asa Cha",
+          "url": "https://www.klyvr.art/work/asa-cha"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Calibré",
+          "url": "https://www.klyvr.art/work/calibre"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Falohop Library",
+          "url": "https://www.klyvr.art/work/story-book"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Dip N Drip",
+          "url": "https://www.klyvr.art/work/dip-n-drip"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.klyvr.art/#faq-schema",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What do I need to send?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with a link to the product you want to feature. For production, we’ll ask for approved label artwork, clear product photos or renders, and any brand guidelines or required wording."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work from product photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Photos are enough for us to assess the project and may work for an initial concept. For final ads where the label must be readable, we’ll confirm what artwork and references we need before you book."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What counts as an ad concept?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A concept is a distinct idea for selling the product, with its own hook and visual direction. For example, one ad might show how the product fits into a daily routine while another highlights a specific ingredient or feature. The pilot delivers four finished assets across two concepts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does the pilot take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First concepts are delivered in 48 hours, with the final creative batch ready in 5 days once we’ve reviewed your files and confirmed the scope. We’ll also agree on when your team can review the product and creative direction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What files will I receive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You’ll receive three JPGs and one MP4 in the agreed formats. If you need editable files or an export of the digital product asset, tell us during scoping so we can confirm what’s available and include it in the quote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you run the ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your team or media buyer handles publishing, spend, and campaign management. We deliver the creative files for your team to test."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I want more creative after the pilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can use the approved product asset for another batch or discuss a recurring schedule based on how often your team needs new concepts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you keep label text 100% accurate compared to AI product photo generators?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Self-serve AI generators hallucinate typography, warp curved logos, and alter ingredient claims. Klyvr builds a calibrated digital product asset directly from your approved vector packaging dielines (AI/PDF) and composites every frame in a studio lighting pipeline, signed off by senior packaging art directors before delivery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which CPG categories and packaging formats do you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We specialize in packaged-goods brands across functional beverages, ceremonial matcha and specialty tea, botanical skincare and cosmetics, herbal tonics and supplements, and packaged food—covering amber or clear glass jars and droppers, aluminum tins and cans, flexible stand-up pouches, and folding cartons."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the $800 pilot compare to a traditional $8,000 product photoshoot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A traditional studio shoot typically costs $8,000+, requires shipping physical samples, and takes four weeks for one set of stills. Klyvr’s flat $800 Paid Pilot delivers first concepts in 48 hours and a final batch of three 4:5 static ads plus one 9:16 motion ad in 5 days—along with a reusable digital product asset you can launch before print runs arrive."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header
   class="fnb_wrap"
   data-anm-floating-navbar
@@ -298,7 +535,7 @@ h2 em .ser,h1 em .ser{color:inherit}
   <div class="fnb_bg" data-anm-fnb-bg aria-hidden="true"></div>
 
   <nav class="fnb_nav" data-anm-fnb-nav aria-label="Main">
-    <a class="fnb_logo" data-anm-fnb-logo href="#top" aria-label="Klyvr">
+    <a class="fnb_logo" data-anm-fnb-logo href="/#top" aria-label="Klyvr">
       <svg class="fnb_logo_svg" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6" fill="currentColor" fill-opacity="0.14"/><rect x="5.5" y="5.5" width="2.8" height="13" rx="0.9" fill="currentColor"/><path d="M10 12L15.8 5.5H18.8L13.1 11.8L19 18.5H15.8L10 12Z" fill="currentColor"/><circle cx="17.5" cy="6.8" r="1.4" fill="#CC5500"/></svg>
       <span class="fnb_logo_text" data-anm-fnb-logo-text>Klyvr</span>
     </a>
@@ -314,7 +551,8 @@ h2 em .ser,h1 em .ser{color:inherit}
   </nav>
 </header>
 
-<header class="hero" id="top">
+<main id="main-content">
+<section class="hero" id="top" aria-label="Featured CPG campaigns">
   <div
     class="cs_wrap"
     data-anm-curtain-slider
@@ -326,19 +564,19 @@ h2 em .ser,h1 em .ser{color:inherit}
   >
     <div class="cs_slides" data-anm-cs-slides>
       <div class="cs_slide" data-anm-cs-slide data-title="Herb, Roots &amp; Co." data-label="01 · Herbal Cider Motion Ad">
-        <video src="hero_herbal_cider.mp4" poster="hero_herbal_cider_poster.jpg" muted loop playsinline></video>
+        <video src="/hero_herbal_cider.mp4" poster="/hero_herbal_cider_poster.jpg" muted loop playsinline preload="auto"></video>
       </div>
       <div class="cs_slide" data-anm-cs-slide data-title="Asa Cha" data-label="02 · Ceremonial Matcha Film">
-        <video src="hero_ceremonial_matcha.mp4" poster="hero_ceremonial_matcha_poster.jpg" muted loop playsinline></video>
+        <video src="/hero_ceremonial_matcha.mp4" poster="/hero_ceremonial_matcha_poster.jpg" muted loop playsinline preload="none"></video>
       </div>
       <div class="cs_slide" data-anm-cs-slide data-title="Calibré" data-label="03 · Botanical Tallow Balm Ad">
-        <video src="hero_tallow_balm.mp4" poster="hero_tallow_balm_poster.jpg" muted loop playsinline></video>
+        <video src="/hero_tallow_balm.mp4" poster="/hero_tallow_balm_poster.jpg" muted loop playsinline preload="none"></video>
       </div>
       <div class="cs_slide" data-anm-cs-slide data-title="Dip N Drip" data-label="04 · Fast-Food Launch Film">
-        <video src="hero_dipndrip.mp4" poster="hero_dipndrip_poster.jpg" muted loop playsinline></video>
+        <video src="/hero_dipndrip.mp4" poster="/hero_dipndrip_poster.jpg" muted loop playsinline preload="none"></video>
       </div>
       <div class="cs_slide" data-anm-cs-slide data-title="Dieline to Final Ad" data-label="05 · End-to-End Pipeline">
-        <video src="hero_split_screen.mp4" poster="sauce_dieline.jpg" muted loop playsinline></video>
+        <video src="/hero_split_screen.mp4" poster="/sauce_dieline.jpg" muted loop playsinline preload="none"></video>
       </div>
     </div>
     <div class="cs_stage" data-anm-cs-stage></div>
@@ -351,25 +589,25 @@ h2 em .ser,h1 em .ser{color:inherit}
       <h1>Fresh ads for the product you already <span class="ser">sell.</span></h1>
     </div>
   </div>
-</header>
+</section>
 
 <section id="proof" data-anm-fnb-hide-start><div class="wrap">
 <div class="eldv_block rv"><div class="cap">[ 01 ] <b>Work</b></div></div>
 <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#1D1D1F" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
 <h2 class="rv" style="max-width:1100px">One product, turned into a <em>finished <span class="ser">campaign.</span></em></h2>
 <div class="cases rv">
-<a class="case" href="work/herb-roots-co.html"><div class="frame"><img src="assets/work/herb-roots/01-spice-flatlay.jpg" alt="Herb, Roots &amp; Co. herbal cider pouch studio flatlay"></div><div class="ph"><b class="num">01</b><b style="font-weight:400;margin-right:auto">Herb, Roots &amp; Co.</b><span>Case study ↗</span></div></a>
-<a class="case" href="work/asa-cha.html"><div class="frame"><img src="assets/work/asa-cha/03-tin-in-hands.jpg" alt="Asa Cha Ceremonial Matcha tin studio shot"></div><div class="ph"><b class="num">02</b><b style="font-weight:400;margin-right:auto">Asa Cha</b><span>Case study ↗</span></div></a>
-<a class="case" href="work/calibre.html"><div class="frame"><img src="assets/work/calibre/07-botanical-linen.jpg" alt="Calibré Botanical Tallow Balm amber jar on organic linen"></div><div class="ph"><b class="num">03</b><b style="font-weight:400;margin-right:auto">Calibré</b><span>Case study ↗</span></div></a>
-<a class="case" href="work/story-book.html"><div class="frame" style="background:#fff;border:1px solid var(--line)"><img src="assets/work/story-book/book-2.gif" alt="Falohop Library The Coco-Nuts bilingual story book collection"></div><div class="ph"><b class="num">04</b><b style="font-weight:400;margin-right:auto">Falohop Library</b><span>Case study ↗</span></div></a>
-<a class="case wide" href="work/dip-n-drip.html"><div class="frame"><img src="assets/work/dip-n-drip/09-burger-bliss.jpg" alt="Dip N Drip fast-food brand identity, packaging, and burger campaign"></div><div class="ph"><b class="num">05</b><b style="font-weight:400;margin-right:auto">Dip N Drip</b><span>Case study ↗</span></div></a>
+<a class="case" href="/work/herb-roots-co"><div class="frame"><picture><source srcset="/assets/work/herb-roots/01-spice-flatlay.webp" type="image/webp"><img width="1920" height="1072" src="/assets/work/herb-roots/01-spice-flatlay.jpg" alt="Herb, Roots &amp; Co. herbal cider pouch studio flatlay" decoding="async"></picture></div><div class="ph"><b class="num">01</b><b style="font-weight:400;margin-right:auto">Herb, Roots &amp; Co.</b><span>Case study ↗</span></div></a>
+<a class="case" href="/work/asa-cha"><div class="frame"><picture><source srcset="/assets/work/asa-cha/03-tin-in-hands.webp" type="image/webp"><img width="1600" height="893" src="/assets/work/asa-cha/03-tin-in-hands.jpg" alt="Asa Cha Ceremonial Matcha tin studio shot" decoding="async"></picture></div><div class="ph"><b class="num">02</b><b style="font-weight:400;margin-right:auto">Asa Cha</b><span>Case study ↗</span></div></a>
+<a class="case" href="/work/calibre"><div class="frame"><picture><source srcset="/assets/work/calibre/07-botanical-linen.webp" type="image/webp"><img width="1600" height="1067" src="/assets/work/calibre/07-botanical-linen.jpg" alt="Calibré Botanical Tallow Balm amber jar on organic linen" decoding="async"></picture></div><div class="ph"><b class="num">03</b><b style="font-weight:400;margin-right:auto">Calibré</b><span>Case study ↗</span></div></a>
+<a class="case" href="/work/story-book"><div class="frame" style="background:#fff;border:1px solid var(--line)"><img width="1200" height="669" src="/assets/work/story-book/book-2.gif" alt="Falohop Library The Coco-Nuts bilingual story book collection" decoding="async"></div><div class="ph"><b class="num">04</b><b style="font-weight:400;margin-right:auto">Falohop Library</b><span>Case study ↗</span></div></a>
+<a class="case wide" href="/work/dip-n-drip"><div class="frame"><picture><source srcset="/assets/work/dip-n-drip/09-burger-bliss.webp" type="image/webp"><img width="1600" height="900" src="/assets/work/dip-n-drip/09-burger-bliss.jpg" alt="Dip N Drip fast-food brand identity, packaging, and burger campaign" decoding="async"></picture></div><div class="ph"><b class="num">05</b><b style="font-weight:400;margin-right:auto">Dip N Drip</b><span>Case study ↗</span></div></a>
 </div>
 <div class="idx rv">
-<a href="work/herb-roots-co.html"><span>01</span>Herb, Roots &amp; Co.<span>Herbal cider &amp; spiced beverage</span><span>↗</span></a>
-<a href="work/asa-cha.html"><span>02</span>Asa Cha<span>Ceremonial matcha</span><span>↗</span></a>
-<a href="work/calibre.html"><span>03</span>Calibré<span>Botanical skincare</span><span>↗</span></a>
-<a href="work/story-book.html"><span>04</span>Falohop Library<span>Bilingual story book &amp; characters</span><span>↗</span></a>
-<a href="work/dip-n-drip.html"><span>05</span>Dip N Drip<span>Fast-food brand, packaging &amp; motion</span><span>↗</span></a>
+<a href="/work/herb-roots-co"><span>01</span>Herb, Roots &amp; Co.<span>Herbal cider &amp; spiced beverage</span><span>↗</span></a>
+<a href="/work/asa-cha"><span>02</span>Asa Cha<span>Ceremonial matcha</span><span>↗</span></a>
+<a href="/work/calibre"><span>03</span>Calibré<span>Botanical skincare</span><span>↗</span></a>
+<a href="/work/story-book"><span>04</span>Falohop Library<span>Bilingual story book &amp; characters</span><span>↗</span></a>
+<a href="/work/dip-n-drip"><span>05</span>Dip N Drip<span>Fast-food brand, packaging &amp; motion</span><span>↗</span></a>
 </div>
 <div class="brands rv"><span>Herb, Roots &amp; Co.</span><span>Asa Cha</span><span>Calibré</span><span>Falohop Library</span><span>Dip N Drip</span></div>
 </div></section>
@@ -379,8 +617,8 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="eldv_divider" data-anm-elastic-divider data-anm-color="#F2F0EB" data-anm-weight="1.5" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="38"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div>
 <h2 class="rv" style="max-width:1100px">Your product is great. <em>Your ads are held hostage by bad options.</em></h2>
 <div class="pair rv">
-<div class="frame"><img src="generic_ai.jpg" alt="Generic AI output with warped label"><span class="tag">[ Self-serve AI ]</span></div>
-<div class="frame"><img src="studio_shoot.jpg" alt="Traditional photoshoot"><span class="tag">[ Traditional shoot ]</span></div>
+<div class="frame"><picture><source srcset="/generic_ai.webp" type="image/webp"><img width="1200" height="896" src="/generic_ai.jpg" alt="Generic AI output with warped label" decoding="async"></picture><span class="tag">[ Self-serve AI ]</span></div>
+<div class="frame"><picture><source srcset="/studio_shoot.webp" type="image/webp"><img width="1200" height="896" src="/studio_shoot.jpg" alt="Traditional photoshoot" decoding="async"></picture><span class="tag">[ Traditional shoot ]</span></div>
 </div>
 <div class="cost rv">
 <div><span class="cap">Self-serve AI</span><h3>Your label, but wrong.</h3><p>Warped logo text, hallucinated bottle caps and plastic-looking textures. Customers notice, trust drops, and you can't legally run it.</p></div>
@@ -412,7 +650,7 @@ h2 em .ser,h1 em .ser{color:inherit}
             <span class="prl_step_title">100% pixel-perfect labels</span>
             <span class="prl_step_text">Built from your dielines, so every logo, claim and cap is exact.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <img src="assets/home/solution-01-labels.jpg" alt="Calibré approved vector dieline matched 100% to rendered jar label" loading="lazy" />
+              <picture><source srcset="/assets/home/solution-01-labels.webp" type="image/webp"><img width="1600" height="1000" src="/assets/home/solution-01-labels.jpg" alt="Calibré approved vector dieline matched 100% to rendered jar label" loading="lazy" decoding="async" /></picture>
             </span>
           </button>
         </li>
@@ -422,7 +660,7 @@ h2 em .ser,h1 em .ser{color:inherit}
             <span class="prl_step_title">Real studio lighting</span>
             <span class="prl_step_text">Glass, foil and board render with believable depth—not plastic.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <img src="assets/work/calibre/05-travertine-jar.jpg" style="object-position:50% 60%" alt="Calibré amber glass tallow balm jar in natural sunlit studio lighting" loading="lazy" />
+              <picture><source srcset="/assets/work/calibre/05-travertine-jar.webp" type="image/webp"><img width="1400" height="1875" src="/assets/work/calibre/05-travertine-jar.jpg" style="object-position:50% 60%" alt="Calibré amber glass tallow balm jar in natural sunlit studio lighting" loading="lazy" decoding="async" /></picture>
             </span>
           </button>
         </li>
@@ -432,7 +670,7 @@ h2 em .ser,h1 em .ser{color:inherit}
             <span class="prl_step_title">First concepts in 48 hours, final batch in 5 days</span>
             <span class="prl_step_text">A packaging designer signs off on every asset before it reaches you.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <video src="assets/work/calibre/calibre-lifestyle-film.mp4" poster="hero_tallow_balm_poster.jpg" autoplay muted loop playsinline aria-label="Calibré finished motion ad video"></video>
+              <video src="/assets/work/calibre/calibre-lifestyle-film.mp4" poster="/hero_tallow_balm_poster.jpg" preload="metadata" autoplay muted loop playsinline aria-label="Calibré finished motion ad video"></video>
               <span class="prl_vid_tag">Calibré · Motion Ad</span>
             </span>
           </button>
@@ -453,6 +691,7 @@ h2 em .ser,h1 em .ser{color:inherit}
   <p class="tier-lead">For packaged-goods brands that already have approved packaging and want fresh creative to test on Meta.</p>
   <p class="tier-note" style="margin-top:auto">First concepts in 48 hours, final batch in 5 days once your product references and artwork are confirmed. Additional SKUs and formats can be quoted separately.</p>
   <button class="btn" data-open>Start a pilot</button>
+  <div class="svc-links"><a class="svc-link" href="/cpg-meta-ads">CPG Meta ad creative guide →</a><a class="svc-link" href="/dieline-to-3d-photography">Dieline to 3D photography →</a></div>
 </div>
 <div class="tier dark">
   <span class="cap">What’s included</span>
@@ -491,7 +730,7 @@ h2 em .ser,h1 em .ser{color:inherit}
             <span class="prl_step_title">Send us one product</span>
             <span class="prl_step_text">Share your product page, packaging artwork, and clear photos or renders. Tell us what you’re promoting and who you want to reach.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <img src="assets/home/process-01-shopify.jpg" alt="Herb, Roots &amp; Co. Shopify product page with shared dieline and reference files" loading="lazy" />
+              <picture><source srcset="/assets/home/process-01-shopify.webp" type="image/webp"><img width="1600" height="1000" src="/assets/home/process-01-shopify.jpg" alt="Herb, Roots &amp; Co. Shopify product page with shared dieline and reference files" loading="lazy" decoding="async" /></picture>
             </span>
           </button>
         </li>
@@ -501,7 +740,7 @@ h2 em .ser,h1 em .ser{color:inherit}
             <span class="prl_step_title">Approve the product and direction</span>
             <span class="prl_step_text">We create a reusable digital version of your product and propose two ad concepts. You review the product and creative direction before we finish the batch.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <img src="assets/home/process-02-3d-env.jpg" alt="Herb, Roots &amp; Co. reusable 3D digital pouch asset in studio viewport with concept approval" loading="lazy" />
+              <picture><source srcset="/assets/home/process-02-3d-env.webp" type="image/webp"><img width="1600" height="1000" src="/assets/home/process-02-3d-env.jpg" alt="Herb, Roots &amp; Co. reusable 3D digital pouch asset in studio viewport with concept approval" loading="lazy" decoding="async" /></picture>
             </span>
           </button>
         </li>
@@ -511,7 +750,7 @@ h2 em .ser,h1 em .ser{color:inherit}
             <span class="prl_step_title">Get your creative batch</span>
             <span class="prl_step_text">We deliver three static ads and one short vertical motion ad. One consolidated revision round is included so you can gather feedback from your team in one pass.</span>
             <span class="prl_step_media" data-anm-prl-media>
-              <img src="assets/home/process-03-batch.jpg" alt="Final Herb, Roots &amp; Co. creative batch combining three 4:5 static ads and one 9:16 vertical motion ad" loading="lazy" />
+              <picture><source srcset="/assets/home/process-03-batch.webp" type="image/webp"><img width="1600" height="1000" src="/assets/home/process-03-batch.jpg" alt="Final Herb, Roots &amp; Co. creative batch combining three 4:5 static ads and one 9:16 vertical motion ad" loading="lazy" decoding="async" /></picture>
             </span>
           </button>
         </li>
@@ -522,20 +761,20 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="sheet rv">
 <div class="sheet-top"><span class="cap">[ Contact sheet ] <b>One pack, four outputs — Asa Cha</b></span><span class="cap">Pilot Batch / Frames 01–04</span></div>
 <div class="sheet-row">
-<figure class="cs"><i></i><img src="assets/work/asa-cha/05-concept01-dieline.jpg" style="object-fit:contain;background:#F7F5F0;padding:8px" alt="Asa Cha Ceremonial Matcha packaging dieline artwork" loading="lazy"><figcaption><span>01 Artwork</span><span>Input</span></figcaption></figure>
-<figure class="cs"><i></i><img src="assets/work/asa-cha/06-concept01-mockup.jpg" alt="Asa Cha reusable digital product asset — carton and tin" loading="lazy"><figcaption><span>02 Product</span><span>Asset</span></figcaption></figure>
-<figure class="cs"><i></i><img src="assets/work/asa-cha/02-overhead-matcha.jpg" style="object-position:85% 50%" alt="Asa Cha static editorial ad flatlay" loading="lazy"><figcaption><span>03 Static 4:5</span><span>Meta</span></figcaption></figure>
-<figure class="cs"><i></i><div style="position:relative;border-radius:4px;overflow:hidden"><img src="assets/work/asa-cha/01-whisking-ritual.jpg" style="object-position:68% 50%" alt="Asa Cha ceremonial matcha motion film frame" loading="lazy"><span class="dg-play" style="width:36px;height:36px" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg></span></div><figcaption><span>04 Motion 9:16</span><span>Vertical</span></figcaption></figure>
+<figure class="cs"><i></i><picture><source srcset="/assets/work/asa-cha/05-concept01-dieline.webp" type="image/webp"><img width="1600" height="988" src="/assets/work/asa-cha/05-concept01-dieline.jpg" style="object-fit:contain;background:#F7F5F0;padding:8px" alt="Asa Cha Ceremonial Matcha packaging dieline artwork" loading="lazy" decoding="async"></picture><figcaption><span>01 Artwork</span><span>Input</span></figcaption></figure>
+<figure class="cs"><i></i><picture><source srcset="/assets/work/asa-cha/06-concept01-mockup.webp" type="image/webp"><img width="1600" height="1195" src="/assets/work/asa-cha/06-concept01-mockup.jpg" alt="Asa Cha reusable digital product asset — carton and tin" loading="lazy" decoding="async"></picture><figcaption><span>02 Product</span><span>Asset</span></figcaption></figure>
+<figure class="cs"><i></i><picture><source srcset="/assets/work/asa-cha/02-overhead-matcha.webp" type="image/webp"><img width="1600" height="893" src="/assets/work/asa-cha/02-overhead-matcha.jpg" style="object-position:85% 50%" alt="Asa Cha static editorial ad flatlay" loading="lazy" decoding="async"></picture><figcaption><span>03 Static 4:5</span><span>Meta</span></figcaption></figure>
+<figure class="cs"><i></i><div style="position:relative;border-radius:4px;overflow:hidden;aspect-ratio:1"><picture><source srcset="/assets/work/asa-cha/01-whisking-ritual.webp" type="image/webp"><img width="1920" height="1072" src="/assets/work/asa-cha/01-whisking-ritual.jpg" style="object-position:68% 50%" alt="Asa Cha ceremonial matcha motion film frame" loading="lazy" decoding="async"></picture><span class="dg-play" style="width:36px;height:36px" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg></span></div><figcaption><span>04 Motion 9:16</span><span>Vertical</span></figcaption></figure>
 </div></div>
 <div class="dash rv">
-<aside><div class="logo"><svg style="width:20px;height:20px;vertical-align:-4px;margin-right:7px;display:inline-block" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#1D1D1F"/><rect x="5.5" y="5.5" width="2.8" height="13" rx="0.9" fill="#F2F0EB"/><path d="M10 12L15.8 5.5H18.8L13.1 11.8L19 18.5H15.8L10 12Z" fill="#F2F0EB"/><circle cx="17.5" cy="6.8" r="1.4" fill="#CC5500"/></svg>Klyvr®</div><span class="on">Pilot batch</span><span>Product asset</span><span>Concepts</span><span>Revisions</span><span>Delivery</span></aside>
-<main>
+<div class="dash-aside" aria-hidden="true"><div class="logo"><svg style="width:20px;height:20px;vertical-align:-4px;margin-right:7px;display:inline-block" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#1D1D1F"/><rect x="5.5" y="5.5" width="2.8" height="13" rx="0.9" fill="#F2F0EB"/><path d="M10 12L15.8 5.5H18.8L13.1 11.8L19 18.5H15.8L10 12Z" fill="#F2F0EB"/><circle cx="17.5" cy="6.8" r="1.4" fill="#CC5500"/></svg>Klyvr®</div><span class="on">Pilot batch</span><span>Product asset</span><span>Concepts</span><span>Revisions</span><span>Delivery</span></div>
+<div class="dash-main">
 <div class="dh"><h4>Paid pilot deliverables <span>SKU: Calibré Tallow Balm</span></h4><span class="btn sm" data-open>Start a pilot</span></div>
 <div class="dm"><div><strong>04</strong><span>Finished assets (3 JPG + 1 MP4)</span></div><div><strong>02</strong><span>Distinct ad concepts</span></div><div><strong>01</strong><span>Consolidated revision round</span></div></div>
 <div class="dg">
 <div class="dg-card">
   <div class="dg-media">
-    <img src="assets/work/calibre/05-travertine-jar.jpg" alt="Calibré Tallow Balm static ad concept 1 — ingredient purity" loading="lazy">
+    <picture><source srcset="/assets/work/calibre/05-travertine-jar.webp" type="image/webp"><img width="1400" height="1875" src="/assets/work/calibre/05-travertine-jar.jpg" alt="Calibré Tallow Balm static ad concept 1 — ingredient purity" loading="lazy" decoding="async"></picture>
     <div class="dg-ad-top">
       <span class="dg-ad-kicker">Concept 01 · Purity</span>
       <div class="dg-ad-hook">Two ingredients.<br>Zero fillers.</div>
@@ -546,7 +785,7 @@ h2 em .ser,h1 em .ser{color:inherit}
 </div>
 <div class="dg-card">
   <div class="dg-media">
-    <img src="assets/work/calibre/03-skin-editorial.jpg" alt="Calibré Tallow Balm static ad concept 1 — daily skin ritual" loading="lazy">
+    <picture><source srcset="/assets/work/calibre/03-skin-editorial.webp" type="image/webp"><img width="1600" height="893" src="/assets/work/calibre/03-skin-editorial.jpg" alt="Calibré Tallow Balm static ad concept 1 — daily skin ritual" loading="lazy" decoding="async"></picture>
     <div class="dg-ad-top">
       <span class="dg-ad-kicker">Concept 01 · Ritual</span>
       <div class="dg-ad-hook">Dry skin relief,<br>without fragrance.</div>
@@ -557,7 +796,7 @@ h2 em .ser,h1 em .ser{color:inherit}
 </div>
 <div class="dg-card">
   <div class="dg-media">
-    <img src="assets/work/calibre/07-botanical-linen.jpg" alt="Calibré Tallow Balm static ad concept 2 — tactile botanical craft" loading="lazy">
+    <picture><source srcset="/assets/work/calibre/07-botanical-linen.webp" type="image/webp"><img width="1600" height="1067" src="/assets/work/calibre/07-botanical-linen.jpg" alt="Calibré Tallow Balm static ad concept 2 — tactile botanical craft" loading="lazy" decoding="async"></picture>
     <div class="dg-ad-top">
       <span class="dg-ad-kicker">Concept 02 · Craft</span>
       <div class="dg-ad-hook">Melts on contact.<br>Locks in moisture.</div>
@@ -569,14 +808,14 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="dg-card">
   <div class="dg-media is-motion">
     <div class="dg-reel">
-      <img src="assets/work/calibre/04-palm-portrait.jpg" alt="Calibré Tallow Balm 9:16 vertical motion ad preview" loading="lazy">
+      <picture><source srcset="/assets/work/calibre/04-palm-portrait.webp" type="image/webp"><img width="1600" height="893" src="/assets/work/calibre/04-palm-portrait.jpg" alt="Calibré Tallow Balm 9:16 vertical motion ad preview" loading="lazy" decoding="async"></picture>
       <span class="dg-play" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg></span>
       <div class="dg-reel-cap"><span>9:16 REEL</span><span>0:12</span></div>
     </div>
   </div>
   <div class="it"><span>Motion_04 (9:16)</span><span>MP4</span></div>
 </div>
-</div></main></div>
+</div></div></div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -585,101 +824,143 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="faq-grid">
 <div><h2 class="rv" style="font-size:clamp(36px,4.4vw,64px)">Questions, <em>answered.</em></h2></div>
 <div class="accordion_section rv" data-anm-accordion data-anm-allow-multiple="false" data-anm-icon-mode="both">
-  <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
-    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
+  <div class="accordion_item" data-anm-accordion-item data-anm-open="true" data-anm-duration="0.55" data-anm-ease="expo.inOut">
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-1" aria-expanded="true" aria-controls="faq-panel-1">
       <span class="accordion_title">What do I need to send?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
       </span>
     </button>
-    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" aria-hidden="false">
       <div class="accordion_inner">
         <p class="accordion_text">Start with a link to the product you want to feature. For production, we’ll ask for approved label artwork, clear product photos or renders, and any brand guidelines or required wording.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
-    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
       <span class="accordion_title">Can you work from product photos?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
       </span>
     </button>
-    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" aria-hidden="true">
       <div class="accordion_inner">
         <p class="accordion_text">Photos are enough for us to assess the project and may work for an initial concept. For final ads where the label must be readable, we’ll confirm what artwork and references we need before you book.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
-    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
       <span class="accordion_title">What counts as an ad concept?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
       </span>
     </button>
-    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" aria-hidden="true">
       <div class="accordion_inner">
         <p class="accordion_text">A concept is a distinct idea for selling the product, with its own hook and visual direction. For example, one ad might show how the product fits into a daily routine while another highlights a specific ingredient or feature. The pilot delivers four finished assets across two concepts.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
-    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
       <span class="accordion_title">How long does the pilot take?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
       </span>
     </button>
-    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" aria-hidden="true">
       <div class="accordion_inner">
         <p class="accordion_text">First concepts are delivered in 48 hours, with the final creative batch ready in 5 days once we’ve reviewed your files and confirmed the scope. We’ll also agree on when your team can review the product and creative direction.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
-    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-5" aria-expanded="false" aria-controls="faq-panel-5">
       <span class="accordion_title">What files will I receive?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
       </span>
     </button>
-    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" aria-hidden="true">
       <div class="accordion_inner">
         <p class="accordion_text">You’ll receive three JPGs and one MP4 in the agreed formats. If you need editable files or an export of the digital product asset, tell us during scoping so we can confirm what’s available and include it in the quote.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
-    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-6" aria-expanded="false" aria-controls="faq-panel-6">
       <span class="accordion_title">Do you run the ads?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
       </span>
     </button>
-    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" aria-hidden="true">
       <div class="accordion_inner">
         <p class="accordion_text">Your team or media buyer handles publishing, spend, and campaign management. We deliver the creative files for your team to test.</p>
       </div>
     </div>
   </div>
   <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
-    <button type="button" class="accordion_trigger" data-anm-accordion-trigger>
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-7" aria-expanded="false" aria-controls="faq-panel-7">
       <span class="accordion_title">What if I want more creative after the pilot?</span>
       <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
         <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
         <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
       </span>
     </button>
-    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100">
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-7" role="region" aria-labelledby="faq-btn-7" aria-hidden="true">
       <div class="accordion_inner">
         <p class="accordion_text">We can use the approved product asset for another batch or discuss a recurring schedule based on how often your team needs new concepts.</p>
+      </div>
+    </div>
+  </div>
+  <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-8" aria-expanded="false" aria-controls="faq-panel-8">
+      <span class="accordion_title">How do you keep label text 100% accurate compared to AI product photo generators?</span>
+      <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
+        <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
+        <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
+      </span>
+    </button>
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-8" role="region" aria-labelledby="faq-btn-8" aria-hidden="true">
+      <div class="accordion_inner">
+        <p class="accordion_text">Self-serve AI generators hallucinate typography, warp curved logos, and alter ingredient claims. Klyvr builds a calibrated digital product asset directly from your approved vector packaging dielines (AI/PDF) and composites every frame in a studio lighting pipeline, signed off by senior packaging art directors before delivery.</p>
+      </div>
+    </div>
+  </div>
+  <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-9" aria-expanded="false" aria-controls="faq-panel-9">
+      <span class="accordion_title">Which CPG categories and packaging formats do you work with?</span>
+      <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
+        <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
+        <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
+      </span>
+    </button>
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-9" role="region" aria-labelledby="faq-btn-9" aria-hidden="true">
+      <div class="accordion_inner">
+        <p class="accordion_text">We specialize in packaged-goods brands across functional beverages, ceremonial matcha and specialty tea, botanical skincare and cosmetics, herbal tonics and supplements, and packaged food—covering amber or clear glass jars and droppers, aluminum tins and cans, flexible stand-up pouches, and folding cartons.</p>
+      </div>
+    </div>
+  </div>
+  <div class="accordion_item" data-anm-accordion-item data-anm-duration="0.55" data-anm-ease="expo.inOut">
+    <button type="button" class="accordion_trigger" data-anm-accordion-trigger id="faq-btn-10" aria-expanded="false" aria-controls="faq-panel-10">
+      <span class="accordion_title">How does the $800 pilot compare to a traditional $8,000 product photoshoot?</span>
+      <span class="accordion_icon" data-anm-accordion-icon data-anm-icon-rotation="-180" aria-hidden="true">
+        <span class="accordion_icon_bar accordion_icon_h" data-anm-accordion-icon-horizontal></span>
+        <span class="accordion_icon_bar accordion_icon_v" data-anm-accordion-icon-vertical></span>
+      </span>
+    </button>
+    <div class="accordion_content" data-anm-accordion-content data-anm-accordion-stagger-text data-anm-stagger-start-delay="100" id="faq-panel-10" role="region" aria-labelledby="faq-btn-10" aria-hidden="true">
+      <div class="accordion_inner">
+        <p class="accordion_text">A traditional studio shoot typically costs $8,000+, requires shipping physical samples, and takes four weeks for one set of stills. Klyvr’s flat $800 Paid Pilot delivers first concepts in 48 hours and a final batch of three 4:5 static ads plus one 9:16 motion ad in 5 days—along with a reusable digital product asset you can launch before print runs arrive.</p>
       </div>
     </div>
   </div>
@@ -693,27 +974,33 @@ h2 em .ser,h1 em .ser{color:inherit}
 <div class="row rv"><button class="btn lg" data-open>Start a pilot →</button><span>$800 one-time project · Three JPGs &amp; one MP4 ready for Meta.</span></div>
 </div></section>
 
+</main>
+
 <footer><div class="wrap">
 <div class="fg">
 <div class="lead">Studio-quality packaging ads, built from your approved artwork.</div>
-<div><h5>Product</h5><ul><li><a href="#proof">Work</a></li><li><a href="#how">Process</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-<div><h5>Company</h5><ul><li><a href="#top">About</a></li><li><a href="mailto:waqas@klyvr.art">Contact</a></li><li><a href="#" data-open>Start a pilot</a></li></ul></div>
-<div><h5>Follow</h5><ul><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">X / Twitter</a></li></ul></div>
+<div><h2 class="ft-h">Services</h2><ul><li><a href="/cpg-meta-ads">CPG Meta Ad Creative</a></li><li><a href="/dieline-to-3d-photography">Dieline to 3D Photography</a></li><li><a href="/#how">Process</a></li><li><a href="/#pricing">$800 Paid Pilot</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
+<div><h2 class="ft-h">Case Studies</h2><ul><li><a href="/work/herb-roots-co">Herb, Roots &amp; Co.</a></li><li><a href="/work/asa-cha">Asa Cha</a></li><li><a href="/work/calibre">Calibré</a></li><li><a href="/work/story-book">Falohop Library</a></li><li><a href="/work/dip-n-drip">Dip N Drip</a></li></ul></div>
+<div><h2 class="ft-h">Connect</h2><ul><li><a href="/#cta" data-open>Start a pilot</a></li><li><a href="https://calendly.com/newstart6004/30min" target="_blank" rel="noopener noreferrer">Book a 30-min call</a></li><li><a href="mailto:waqas@klyvr.art">waqas@klyvr.art</a></li><li><a href="/llms.txt">AI Brief (llms.txt)</a></li></ul></div>
 </div>
 <div class="fl">Klyvr®</div>
-<div class="fb"><span>© 2026 Klyvr. All rights reserved.</span><span><a href="privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a></span></div>
+<div class="fb"><span>© 2026 Klyvr. All rights reserved.</span><span><a href="/privacy">Privacy</a> &nbsp;·&nbsp; <a href="/terms">Terms</a></span></div>
 </div></footer>
 
-<div class="md" id="md"><form class="box" id="f" novalidate>
+<div class="md" id="md" role="dialog" aria-modal="true" aria-label="Pilot inquiry"><form class="box" id="f" toolname="request_klyvr_pilot" tooldescription="Open and prefill a Klyvr $800 Single-SKU Paid Pilot inquiry (name, work email, CPG product URL, optional campaign notes) for human review and confirmation." novalidate>
 <button type="button" class="x" id="cl">Close</button>
 <div class="cap">[ Pilot inquiry ]</div>
 <div id="fb"><h3>Tell us about your product</h3>
-<input name="n" placeholder="Your name" required>
-<input type="email" name="e" placeholder="Work email" required>
-<input type="url" name="u" placeholder="Product page URL" required>
-<textarea name="m" placeholder="What are you promoting? (Optional)"></textarea>
-<div class="box-err" id="fe" role="alert">Your inquiry couldn’t be sent. Please try again or email us directly.</div>
-<button class="btn" style="width:100%;justify-content:center">Request a pilot</button>
+<label class="sr-only" for="pf-static-n">Your name</label>
+<input id="pf-static-n" name="n" placeholder="Your name" autocomplete="name" required>
+<label class="sr-only" for="pf-static-e">Work email</label>
+<input id="pf-static-e" type="email" name="e" placeholder="Work email" autocomplete="email" required>
+<label class="sr-only" for="pf-static-u">Product page URL</label>
+<input id="pf-static-u" type="url" name="u" placeholder="Product page URL" autocomplete="url" required>
+<label class="sr-only" for="pf-static-m">What are you promoting?</label>
+<textarea id="pf-static-m" name="m" placeholder="What are you promoting? (Optional)"></textarea>
+<div class="box-err" id="fe" role="alert">Your inquiry couldn’t be sent. Please try again or email us directly at waqas@klyvr.art.</div>
+<button class="btn" type="submit" style="width:100%;justify-content:center">Request a pilot</button>
 <a class="box-alt" href="https://calendly.com/newstart6004/30min" target="_blank" rel="noopener noreferrer">Prefer to talk first? Book a 30-min call →</a>
 <p class="box-note">We’ll use these details to reply about your project.</p></div>
 </form></div>

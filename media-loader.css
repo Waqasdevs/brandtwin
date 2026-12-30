@@ -51,12 +51,14 @@
 }
 
 .klyvr-skel > img,
+.klyvr-skel > picture > img,
 .klyvr-skel > video {
   opacity: 0;
   transition: opacity 0.38s ease;
 }
 
 .klyvr-skel-done > img,
+.klyvr-skel-done > picture > img,
 .klyvr-skel-done > video {
   opacity: 1;
   transition: opacity 0.38s ease;

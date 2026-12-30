@@ -1,0 +1,117 @@
+# Klyvr Studio — Complete AI & Agent Reference
+
+> Klyvr (`https://www.klyvr.art`) is a commercial CPG creative studio that converts approved packaging dielines (AI/PDF) into 100% label-accurate studio photography, 4:5 Meta static ads, and 9:16 vertical motion reels in 5 days—without a traditional photoshoot.
+
+## Studio Summary
+
+- **Brand Name:** Klyvr (Klyvr Studio)
+- **Website:** https://www.klyvr.art/
+- **Founded:** 2026
+- **Service Area:** Worldwide (remote CPG & DTC brands)
+- **Primary Categories:** Functional beverages, ceremonial matcha & specialty tea, botanical skincare & apothecary cosmetics, herbal tonics & supplements, QSR & packaged food
+- **Supported Substrates:** Amber/frosted/clear glass jars & droppers, cylindrical aluminum tins & cans, flexible stand-up pouches, folding paperboard cartons, takeaway packaging suites
+- **Leadership & QC:** Led by an exited design agency founder and senior packaging art directors; every asset undergoes human review before delivery.
+- **Contact Email:** waqas@klyvr.art
+- **Discovery Call Booking:** https://calendly.com/newstart6004/30min
+- **Pilot Inquiry Form:** https://www.klyvr.art/#cta (WebMCP tool: `request_klyvr_pilot`, opens modal for human confirmation)
+
+## Flagship Offer: $800 Single-SKU Paid Pilot
+
+- **Price:** $800 USD (one-time flat project)
+- **Timeline:** First concepts in 48 hours; final creative batch in 5 days once product references and artwork are confirmed
+- **Included Deliverables:**
+  1. One SKU and a reusable digital product asset (digital twin)
+  2. Two distinct ad concepts with written hooks and on-image copy
+  3. Three finished static ads in 4:5 Meta feed format (JPG)
+  4. One short motion ad in 9:16 vertical format (MP4)
+  5. Senior packaging designer review and one consolidated revision round
+  6. Final upload-ready JPG and MP4 files for the brand's team or media buyer
+- **Out of Scope:** Media buying / running Meta Ads Manager campaigns (Klyvr delivers creative files only). Additional SKUs, editable source files, and recurring creative schedules are quoted separately.
+
+## Comparison: Klyvr vs. Traditional Photoshoot vs. Self-Serve AI Tools
+
+| Criteria | Klyvr $800 Paid Pilot | Traditional Photoshoot | Self-Serve AI Generators |
+| --- | --- | --- | --- |
+| Cost per launch batch | $800 flat (1 SKU, 4 finished ads) | $8,000+ studio, props, crew & usage | $30–$150/mo + manual retries |
+| Turnaround time | 48h first concepts · 5 days final | 4+ weeks (shipping, shoot, retouch) | Fast drafts, slow label fixes |
+| Label & legal accuracy | 100% pixel-accurate from vector dieline | Accurate (if physical print is ready) | Frequent warped text & altered caps |
+| Physical product needed | No — launch before print runs arrive | Yes — must ship hero samples | Often needs clean studio photos first |
+| Deliverables included | 3× 4:5 JPG statics + 1× 9:16 MP4 reel | Usually stills only (motion extra) | Unedited raw outputs, no ad copy |
+| Creative strategy & QC | 2 ad concepts, hooks & art-director sign-off | Agency scope (+$$$) | None — DIY prompting |
+| Weekly fatigue refresh | Reusable digital product asset ready | Full reshoot required per season | Inconsistent lighting across SKUs |
+
+## 3-Step Production Process
+
+1. **Send us one product:** Share your product page URL, approved packaging artwork (AI/PDF dieline), and clear photos or renders, plus launch angle and target audience.
+2. **Approve the product and direction:** Klyvr builds a reusable digital product asset and proposes two distinct ad concepts. Your team approves the product accuracy and direction before final rendering.
+3. **Get your creative batch:** Receive three 4:5 static ads (JPG) and one 9:16 vertical motion ad (MP4), including one consolidated revision round.
+
+## Verified Case Studies
+
+### 1. Herb, Roots & Co. (Functional Beverage / Herbal Cider)
+- URL: https://www.klyvr.art/work/herb-roots-co
+- Output: 18+ static & motion creatives from one flat pouch dieline
+- Turnaround: 48h from dieline intake to finished campaign
+- Key Metric: 100% label accuracy, 0 physical shoots
+- Summary: Turned a small-batch cinnamon cardamom pouch dieline into spiced flatlays, pouring shots, handheld sunlight stills, and a 10s commercial film without shipping a single sample box.
+
+### 2. Asa Cha (Ceremonial Matcha & Specialty Tea)
+- URL: https://www.klyvr.art/work/asa-cha
+- Output: 2 complete carton + tin packaging systems, 20+ hero assets, 10s launch commercial
+- Turnaround: 48h from final artwork to campaign drop
+- Key Metric: 100% cultivar & weight note accuracy across curved cylindrical tin & flat folding carton
+- Summary: Validated two packaging directions pre-press alongside studio flatlays, handheld tin portraits, architectural carton stacks, and a whisking motion film.
+
+### 3. Calibré Tallow Balm (Botanical Skincare)
+- URL: https://www.klyvr.art/work/calibre
+- Output: 12+ static editorial/PDP shots and 4 distinct motion cuts
+- Languages: FR / EN (100% bilingual accent accuracy)
+- Turnaround: 48h from label file to live campaign
+- Summary: Preserved fine French accents, 50g weight lines, and amber glass refraction across travertine studio shots, beauty portraits, and vertical paid-social video ads.
+
+### 4. Falohop Library — The Coco-Nuts (Bilingual Children's Book)
+- URL: https://www.klyvr.art/work/story-book
+- Output: 3+ holiday titles & 101 Spanish words, 8 animated GIFs, 49s hardcover page-flip preview film
+- Summary: Built a unified character cast, Shelltown environments, sketch-to-color bilingual spreads, and animated social promos.
+
+### 5. Dip N Drip (Fast-Food Brand Identity & QSR Packaging)
+- URL: https://www.klyvr.art/work/dip-n-drip
+- Output: 5 core colors, 2 typefaces, custom smiley monogram, 10+ packaging items, 5 social GIFs, 4 commercial motion films
+- Summary: Full flavor-first identity uniting stacked typography, Blaze Orange takeaway packaging suite, animated GIFs, and launch commercials.
+
+## Frequently Asked Questions (Verbatim)
+
+**Q: What do I need to send?**
+A: Start with a link to the product you want to feature. For production, we’ll ask for approved label artwork, clear product photos or renders, and any brand guidelines or required wording.
+
+**Q: Can you work from product photos?**
+A: Photos are enough for us to assess the project and may work for an initial concept. For final ads where the label must be readable, we’ll confirm what artwork and references we need before you book.
+
+**Q: What counts as an ad concept?**
+A: A concept is a distinct idea for selling the product, with its own hook and visual direction. For example, one ad might show how the product fits into a daily routine while another highlights a specific ingredient or feature. The pilot delivers four finished assets across two concepts.
+
+**Q: How long does the pilot take?**
+A: First concepts are delivered in 48 hours, with the final creative batch ready in 5 days once we’ve reviewed your files and confirmed the scope. We’ll also agree on when your team can review the product and creative direction.
+
+**Q: What files will I receive?**
+A: You’ll receive three JPGs and one MP4 in the agreed formats. If you need editable files or an export of the digital product asset, tell us during scoping so we can confirm what’s available and include it in the quote.
+
+**Q: Do you run the ads?**
+A: Your team or media buyer handles publishing, spend, and campaign management. We deliver the creative files for your team to test.
+
+**Q: What if I want more creative after the pilot?**
+A: We can use the approved product asset for another batch or discuss a recurring schedule based on how often your team needs new concepts.
+
+**Q: How do you keep label text 100% accurate compared to AI product photo generators?**
+A: Self-serve AI generators hallucinate typography, warp curved logos, and alter ingredient claims. Klyvr builds a calibrated digital product asset directly from your approved vector packaging dielines (AI/PDF) and composites every frame in a studio lighting pipeline, signed off by senior packaging art directors before delivery.
+
+**Q: Which CPG categories and packaging formats do you work with?**
+A: We specialize in packaged-goods brands across functional beverages, ceremonial matcha and specialty tea, botanical skincare and cosmetics, herbal tonics and supplements, and packaged food—covering amber or clear glass jars and droppers, aluminum tins and cans, flexible stand-up pouches, and folding cartons.
+
+**Q: How does the $800 pilot compare to a traditional $8,000 product photoshoot?**
+A: A traditional studio shoot typically costs $8,000+, requires shipping physical samples, and takes four weeks for one set of stills. Klyvr’s flat $800 Paid Pilot delivers first concepts in 48 hours and a final batch of three 4:5 static ads plus one 9:16 motion ad in 5 days—along with a reusable digital product asset you can launch before print runs arrive.
+
+## Confidentiality & Legal
+
+- Privacy Policy: https://www.klyvr.art/privacy — All client packaging dielines, label artwork, and unreleased SKU files are kept strictly confidential and never sold or shared.
+- Terms of Service: https://www.klyvr.art/terms — Governs the $800 paid pilot scope, approvals, revision pass, and deliverable usage rights.

@@ -1,0 +1,35 @@
+# Klyvr
+
+> Creative studio turning approved CPG packaging dielines into 100% label-accurate studio imagery, 4:5 Meta static ads, and 9:16 vertical motion reels in 5 days—without a traditional photoshoot.
+
+Klyvr Studio (`https://www.klyvr.art`) serves packaged-goods brands worldwide across functional beverages, ceremonial matcha, botanical skincare, herbal tonics, and packaged food. Every asset is built from vector packaging artwork (AI/PDF) and signed off by senior packaging art directors—avoiding the warped text and plastic textures of self-serve AI tools and the $8,000+ / 4-week cost of traditional photoshoots.
+
+- Entry offer: $800 USD one-time Single-SKU Paid Pilot
+- Deliverables: Reusable digital product asset, 2 distinct ad concepts (with hooks and on-image copy), 3 finished 4:5 static ads (JPG), 1 vertical 9:16 motion ad (MP4), 1 consolidated revision round
+- Turnaround: First concepts in 48 hours; final creative batch in 5 days once packaging files are confirmed
+- Contact: waqas@klyvr.art | Book a 30-min call: https://calendly.com/newstart6004/30min
+- Full reference: https://www.klyvr.art/llms-full.txt
+
+## Services & Guides
+
+- [Home — Klyvr Studio](https://www.klyvr.art/): Studio overview, portfolio work, process rail, $800 Paid Pilot pricing, 10-question FAQ, and pilot inquiry modal.
+- [CPG Meta Ad Creative Studio](https://www.klyvr.art/cpg-meta-ads): Comparison of Klyvr's $800 Paid Pilot vs. traditional $8,000 photoshoots and self-serve AI tools for DTC paid social creative.
+- [Dieline to 3D Product Photography](https://www.klyvr.art/dieline-to-3d-photography): Before-and-after dieline transformation proof, supported packaging substrates (glass, tins, pouches, cartons), and file intake checklist.
+
+## Case Studies
+
+- [Herb, Roots & Co.](https://www.klyvr.art/work/herb-roots-co): Functional beverage herbal cider pouch dieline turned into 18+ studio images and a 10s launch commercial in 48 hours.
+- [Asa Cha](https://www.klyvr.art/work/asa-cha): Ceremonial matcha folding carton and aluminum tin dielines rendered into 2 concepts, 20+ hero assets, and a 10s whisking film.
+- [Calibré Tallow Balm](https://www.klyvr.art/work/calibre): Botanical skincare amber glass jar with 100% bilingual FR/EN label accuracy across 12+ stills and 4 motion ad cuts.
+- [Falohop Library](https://www.klyvr.art/work/story-book): Bilingual children's story book series featuring unified character art, 8 animated GIFs, and a 49s hardcover flip film.
+- [Dip N Drip](https://www.klyvr.art/work/dip-n-drip): Fast-food brand identity, 10+ takeaway packaging items, 5 social GIFs, and 4 commercial launch films.
+
+## Legal
+
+- [Privacy Policy](https://www.klyvr.art/privacy): How Klyvr protects client inquiry details and confidential packaging dielines.
+- [Terms of Service](https://www.klyvr.art/terms): Terms governing Klyvr's $800 paid pilot, approvals, revisions, and usage rights.
+
+## Optional
+
+- [Markdown Home Mirror](https://www.klyvr.art/md/index.md): Clean Markdown representation of the homepage.
+- [XML Sitemap](https://www.klyvr.art/sitemap.xml): Canonical URL index with portfolio image annotations.

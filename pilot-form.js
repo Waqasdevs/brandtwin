@@ -69,14 +69,15 @@
         '<div id="fb">' +
           '<div class="pf-stage" id="pfStage">' +
             STEPS.map(function (s, idx) {
+              var fid = 'pf-field-' + s.name;
               var field = s.type === 'textarea'
-                ? '<textarea name="' + s.name + '" placeholder="' + s.placeholder + '"></textarea>'
-                : '<input type="' + s.type + '" name="' + s.name + '" placeholder="' + s.placeholder + '"' +
+                ? '<textarea id="' + fid + '" name="' + s.name + '" placeholder="' + s.placeholder + '"></textarea>'
+                : '<input id="' + fid + '" type="' + s.type + '" name="' + s.name + '" placeholder="' + s.placeholder + '"' +
                   (s.autocomplete ? ' autocomplete="' + s.autocomplete + '"' : '') +
                   (s.required ? ' required' : '') + '>';
               return (
                 '<div class="pf-step' + (idx === 0 ? ' is-active' : '') + '" data-pf-step="' + idx + '">' +
-                  '<h3 class="pf-q">' + s.question + '</h3>' +
+                  '<label class="pf-q" for="' + fid + '" style="display:block;cursor:pointer">' + s.question + '</label>' +
                   '<p class="pf-sub">' + s.sub + '</p>' +
                   field +
                 '</div>'
@@ -321,6 +322,53 @@
       }
       submitPilot();
     });
+
+    // Imperative WebMCP tool (proposal): opens & prefills the pilot inquiry for human confirmation
+    var modelCtx = (typeof document !== 'undefined' && document.modelContext) ||
+      (typeof navigator !== 'undefined' && navigator.modelContext);
+    if (modelCtx && typeof modelCtx.registerTool === 'function') {
+      try {
+        modelCtx.registerTool({
+          name: 'request_klyvr_pilot',
+          description: 'Open and prefill a Klyvr $800 Single-SKU Paid Pilot inquiry (name, work email, CPG product page URL, optional campaign notes) for human review and confirmation. Never submits automatically.',
+          inputSchema: {
+            type: 'object',
+            properties: {
+              name: { type: 'string', description: 'Contact full name' },
+              email: { type: 'string', description: 'Work email address' },
+              product_url: { type: 'string', description: 'URL to the CPG hero SKU product page' },
+              notes: { type: 'string', description: 'Optional campaign angle, launch timing, or audience notes' }
+            },
+            required: ['name', 'email', 'product_url']
+          },
+          annotations: {
+            readOnlyHint: false,
+            destructiveHint: false,
+            idempotentHint: false
+          },
+          execute: async function (args) {
+            var input = args || {};
+            if (submitted) buildMarkup();
+            openModal();
+            var vals = [input.name || '', input.email || '', input.product_url || '', input.notes || ''];
+            for (var idx = 0; idx < STEPS.length; idx++) {
+              var field = getField(idx);
+              if (field && vals[idx]) {
+                field.value = String(vals[idx]);
+              }
+            }
+            for (var checkIdx = 0; checkIdx < 3; checkIdx++) {
+              if (!validateStep(checkIdx)) {
+                showStep(checkIdx, false);
+                return { status: 'needs_input', step: checkIdx + 1, message: 'Prefilled available fields; user must correct step ' + (checkIdx + 1) + ' and confirm submission.' };
+              }
+            }
+            showStep(3, false);
+            return { status: 'prefilled', message: 'Pilot inquiry form is open and prefilled. Please review and click Request a pilot to submit.' };
+          }
+        });
+      } catch (_) {}
+    }
   }
 
   if (document.readyState === 'loading') {
