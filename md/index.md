@@ -1,6 +1,6 @@
 ---
 title: "Klyvr — CPG Ad Creative & Packaging Render Studio | Dieline to Meta Ads"
-description: "Klyvr turns approved CPG packaging dielines into 100% label-accurate studio imagery, 4:5 Meta static ads, and 9:16 motion reels in 5 days—without a photoshoot. Start with an $800 1-SKU pilot."
+description: "Klyvr turns approved CPG packaging dielines into 100% label-accurate studio imagery, 4:5 Meta static ads, and 9:16 motion reels in 5 days—without a photoshoot. Start with a $499 1-SKU pilot."
 canonical: https://www.klyvr.art/
 llms: https://www.klyvr.art/llms.txt
 ---
@@ -101,9 +101,9 @@ Self-serve AI generators hallucinate typography, warp curved logos, and alter in
 
 We specialize in packaged-goods brands across functional beverages, ceremonial matcha and specialty tea, botanical skincare and cosmetics, herbal tonics and supplements, and packaged food—covering amber or clear glass jars and droppers, aluminum tins and cans, flexible stand-up pouches, and folding cartons.
 
-### How does the $800 pilot compare to a traditional $8,000 product photoshoot?
+### How does the $499 pilot compare to a traditional $8,000 product photoshoot?
 
-A traditional studio shoot typically costs $8,000+, requires shipping physical samples, and takes four weeks for one set of stills. Klyvr’s flat $800 Paid Pilot delivers first concepts in 48 hours and a final batch of three 4:5 static ads plus one 9:16 motion ad in 5 days—along with a reusable digital product asset you can launch before print runs arrive.
+A traditional studio shoot typically costs $8,000+, requires shipping physical samples, and takes four weeks for one set of stills. Klyvr’s flat $499 Paid Pilot delivers first concepts in 48 hours and a final batch of three 4:5 static ads plus one 9:16 motion ad in 5 days—along with a reusable digital product asset you can launch before print runs arrive.
 
 ## What product are you promoting next?
 
@@ -112,7 +112,7 @@ Send us the product you’d like to feature. We’ll review it and reply with ne
 ---
 
 Canonical URL: https://www.klyvr.art/
-Start a Pilot ($800 single-SKU): https://www.klyvr.art/#cta
+Start a Pilot ($499 single-SKU): https://www.klyvr.art/#cta
 Book a 30-min call: https://calendly.com/newstart6004/30min
 Email: waqas@klyvr.art
 AI Summary: https://www.klyvr.art/llms.txt

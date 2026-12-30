@@ -1,13 +1,13 @@
 ---
 title: "Terms of Service · Klyvr®"
-description: "Terms of service governing Klyvr's $800 paid pilot, creative deliverables, revisions, and usage rights."
+description: "Terms of service governing Klyvr's $499 paid pilot, creative deliverables, revisions, and usage rights."
 canonical: https://www.klyvr.art/terms
 llms: https://www.klyvr.art/llms.txt
 ---
 
 # Terms of Service
 
-Last updated: December 14, 2026
+Last updated: December 30, 2026
 
 ## 1. Pilot Scope & Deliverables
 
@@ -28,7 +28,7 @@ Questions about these terms or a pilot agreement? Reach us at waqas@klyvr.art.
 ---
 
 Canonical URL: https://www.klyvr.art/terms
-Start a Pilot ($800 single-SKU): https://www.klyvr.art/#cta
+Start a Pilot ($499 single-SKU): https://www.klyvr.art/#cta
 Book a 30-min call: https://calendly.com/newstart6004/30min
 Email: waqas@klyvr.art
 AI Summary: https://www.klyvr.art/llms.txt

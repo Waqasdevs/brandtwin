@@ -1,19 +1,19 @@
 ---
 title: "CPG Meta Ad Creative Studio — Static & Motion Ads Without a Photoshoot · Klyvr®"
-description: "Get 100% label-accurate CPG Meta static ads (4:5) and vertical motion reels (9:16) built from your approved packaging dielines in 5 days. Flat $800 single-SKU pilot."
+description: "Get 100% label-accurate CPG Meta static ads (4:5) and vertical motion reels (9:16) built from your approved packaging dielines in 5 days. Flat $499 single-SKU pilot."
 canonical: https://www.klyvr.art/cpg-meta-ads
 llms: https://www.klyvr.art/llms.txt
 ---
 
 # CPG Meta ad creative, without a photoshoot.
 
-Klyvr is a CPG Meta ad creative studio that turns approved packaging dielines into studio-lit 4:5 static ads and 9:16 vertical motion reels in 5 days. Unlike self-serve AI product tools that warp typography and invent ingredients, Klyvr constructs a reusable digital twin from your vector packaging files (AI/PDF) and composites every scene under senior packaging art-director review. Instead of spending $8,000+ and waiting four weeks for a single photoshoot while paid social ads fatigue every seven days, packaged-goods teams start with a flat $800 one-SKU Paid Pilot: two distinct ad concepts with written hooks, three finished 4:5 JPGs, one 9:16 MP4 motion ad, and one consolidated revision round—ready to upload to Meta Ads Manager with zero sample shipping.
+Klyvr is a CPG Meta ad creative studio that turns approved packaging dielines into studio-lit 4:5 static ads and 9:16 vertical motion reels in 5 days. Unlike self-serve AI product tools that warp typography and invent ingredients, Klyvr constructs a reusable digital twin from your vector packaging files (AI/PDF) and composites every scene under senior packaging art-director review. Instead of spending $8,000+ and waiting four weeks for a single photoshoot while paid social ads fatigue every seven days, packaged-goods teams start with a flat $499 one-SKU Paid Pilot: two distinct ad concepts with written hooks, three finished 4:5 JPGs, one 9:16 MP4 motion ad, and one consolidated revision round—ready to upload to Meta Ads Manager with zero sample shipping.
 
 ## How Klyvr compares to traditional shoots & AI tools.
 
-| Criteria | Klyvr $800 Paid Pilot | Traditional Photoshoot | Self-Serve AI Generators |
+| Criteria | Klyvr $499 Paid Pilot | Traditional Photoshoot | Self-Serve AI Generators |
 | --- | --- | --- | --- |
-| Cost per launch batch | $800 flat (1 SKU, 4 finished ads) | $8,000+ studio, props, crew & usage | $30–$150/mo + hours of prompt retries |
+| Cost per launch batch | $499 flat (1 SKU, 4 finished ads) | $8,000+ studio, props, crew & usage | $30–$150/mo + hours of prompt retries |
 | Turnaround time | 48h first concepts · 5 days final | 4+ weeks (shipping, shoot, retouch) | Fast drafts, slow manual label fixes |
 | Label & legal accuracy | 100% pixel-accurate from vector dieline | Accurate (if physical print is ready) | Frequent warped text, typos & altered caps |
 | Physical product needed | No — launch before print runs arrive | Yes — must ship hero samples | Often needs clean studio photos first |
@@ -21,7 +21,7 @@ Klyvr is a CPG Meta ad creative studio that turns approved packaging dielines in
 | Creative strategy & QC | 2 ad concepts, hooks & art-director sign-off | Depends on agency scope (+$$$) | None — DIY prompting & compliance risk |
 | Weekly fatigue refresh | Reusable digital product asset ready | Full reshoot required per season | Inconsistent lighting across SKUs |
 
-## What ships in 5 days for $800.
+## What ships in 5 days for $499.
 
 ### Reusable Digital Product Asset
 
@@ -67,9 +67,9 @@ Stacked typography, Blaze Orange takeaway packaging suite, social story GIFs, an
 
 Self-serve AI generators frequently warp serif logos, misspell ingredient lists, hallucinate bottle caps, and create glossy plastic reflections. On paid social, warped packaging hurts buyer trust and risks non-compliant claims. Klyvr builds from your approved vector dieline (AI/PDF) and has senior packaging art directors inspect every frame.
 
-### What ad formats are included in the $800 CPG Meta ad pilot?
+### What ad formats are included in the $499 CPG Meta ad pilot?
 
-Each $800 Paid Pilot covers one SKU and delivers a reusable digital product asset, two distinct ad concepts with written hooks and on-image copy, three finished 4:5 feed static ads (JPG), one vertical 9:16 motion ad (MP4), and one consolidated revision round.
+Each $499 Paid Pilot covers one SKU and delivers a reusable digital product asset, two distinct ad concepts with written hooks and on-image copy, three finished 4:5 feed static ads (JPG), one vertical 9:16 motion ad (MP4), and one consolidated revision round.
 
 ### How fast can Klyvr refresh creative when Meta ads fatigue?
 
@@ -90,7 +90,7 @@ Send us the SKU you want to test on Meta. We’ll review your page and reply wit
 ---
 
 Canonical URL: https://www.klyvr.art/cpg-meta-ads
-Start a Pilot ($800 single-SKU): https://www.klyvr.art/#cta
+Start a Pilot ($499 single-SKU): https://www.klyvr.art/#cta
 Book a 30-min call: https://calendly.com/newstart6004/30min
 Email: waqas@klyvr.art
 AI Summary: https://www.klyvr.art/llms.txt

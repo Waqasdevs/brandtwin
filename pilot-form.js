@@ -330,7 +330,7 @@
       try {
         modelCtx.registerTool({
           name: 'request_klyvr_pilot',
-          description: 'Open and prefill a Klyvr $800 Single-SKU Paid Pilot inquiry (name, work email, CPG product page URL, optional campaign notes) for human review and confirmation. Never submits automatically.',
+          description: 'Open and prefill a Klyvr $499 Single-SKU Paid Pilot inquiry (name, work email, CPG product page URL, optional campaign notes) for human review and confirmation. Never submits automatically.',
           inputSchema: {
             type: 'object',
             properties: {

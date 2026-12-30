@@ -15,9 +15,9 @@
 - **Discovery Call Booking:** https://calendly.com/newstart6004/30min
 - **Pilot Inquiry Form:** https://www.klyvr.art/#cta (WebMCP tool: `request_klyvr_pilot`, opens modal for human confirmation)
 
-## Flagship Offer: $800 Single-SKU Paid Pilot
+## Flagship Offer: $499 Single-SKU Paid Pilot
 
-- **Price:** $800 USD (one-time flat project)
+- **Price:** $499 USD (one-time flat project)
 - **Timeline:** First concepts in 48 hours; final creative batch in 5 days once product references and artwork are confirmed
 - **Included Deliverables:**
   1. One SKU and a reusable digital product asset (digital twin)
@@ -30,9 +30,9 @@
 
 ## Comparison: Klyvr vs. Traditional Photoshoot vs. Self-Serve AI Tools
 
-| Criteria | Klyvr $800 Paid Pilot | Traditional Photoshoot | Self-Serve AI Generators |
+| Criteria | Klyvr $499 Paid Pilot | Traditional Photoshoot | Self-Serve AI Generators |
 | --- | --- | --- | --- |
-| Cost per launch batch | $800 flat (1 SKU, 4 finished ads) | $8,000+ studio, props, crew & usage | $30–$150/mo + manual retries |
+| Cost per launch batch | $499 flat (1 SKU, 4 finished ads) | $8,000+ studio, props, crew & usage | $30–$150/mo + manual retries |
 | Turnaround time | 48h first concepts · 5 days final | 4+ weeks (shipping, shoot, retouch) | Fast drafts, slow label fixes |
 | Label & legal accuracy | 100% pixel-accurate from vector dieline | Accurate (if physical print is ready) | Frequent warped text & altered caps |
 | Physical product needed | No — launch before print runs arrive | Yes — must ship hero samples | Often needs clean studio photos first |
@@ -108,10 +108,10 @@ A: Self-serve AI generators hallucinate typography, warp curved logos, and alter
 **Q: Which CPG categories and packaging formats do you work with?**
 A: We specialize in packaged-goods brands across functional beverages, ceremonial matcha and specialty tea, botanical skincare and cosmetics, herbal tonics and supplements, and packaged food—covering amber or clear glass jars and droppers, aluminum tins and cans, flexible stand-up pouches, and folding cartons.
 
-**Q: How does the $800 pilot compare to a traditional $8,000 product photoshoot?**
-A: A traditional studio shoot typically costs $8,000+, requires shipping physical samples, and takes four weeks for one set of stills. Klyvr’s flat $800 Paid Pilot delivers first concepts in 48 hours and a final batch of three 4:5 static ads plus one 9:16 motion ad in 5 days—along with a reusable digital product asset you can launch before print runs arrive.
+**Q: How does the $499 pilot compare to a traditional $8,000 product photoshoot?**
+A: A traditional studio shoot typically costs $8,000+, requires shipping physical samples, and takes four weeks for one set of stills. Klyvr’s flat $499 Paid Pilot delivers first concepts in 48 hours and a final batch of three 4:5 static ads plus one 9:16 motion ad in 5 days—along with a reusable digital product asset you can launch before print runs arrive.
 
 ## Confidentiality & Legal
 
 - Privacy Policy: https://www.klyvr.art/privacy — All client packaging dielines, label artwork, and unreleased SKU files are kept strictly confidential and never sold or shared.
-- Terms of Service: https://www.klyvr.art/terms — Governs the $800 paid pilot scope, approvals, revision pass, and deliverable usage rights.
+- Terms of Service: https://www.klyvr.art/terms — Governs the $499 paid pilot scope, approvals, revision pass, and deliverable usage rights.

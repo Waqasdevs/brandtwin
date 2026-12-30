@@ -89,7 +89,7 @@ Send us the product you’d like to feature. We’ll review it and reply with ne
 ---
 
 Canonical URL: https://www.klyvr.art/work/calibre
-Start a Pilot ($800 single-SKU): https://www.klyvr.art/#cta
+Start a Pilot ($499 single-SKU): https://www.klyvr.art/#cta
 Book a 30-min call: https://calendly.com/newstart6004/30min
 Email: waqas@klyvr.art
 AI Summary: https://www.klyvr.art/llms.txt

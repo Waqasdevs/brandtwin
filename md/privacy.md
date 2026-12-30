@@ -28,7 +28,7 @@ We retain inquiry emails only as long as needed for client communication and pro
 ---
 
 Canonical URL: https://www.klyvr.art/privacy
-Start a Pilot ($800 single-SKU): https://www.klyvr.art/#cta
+Start a Pilot ($499 single-SKU): https://www.klyvr.art/#cta
 Book a 30-min call: https://calendly.com/newstart6004/30min
 Email: waqas@klyvr.art
 AI Summary: https://www.klyvr.art/llms.txt

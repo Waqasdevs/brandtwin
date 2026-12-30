@@ -7,7 +7,7 @@ llms: https://www.klyvr.art/llms.txt
 
 # From flat dieline to studio photography.
 
-Dieline-to-3D product photography replaces physical studio shoots by mapping your approved flat packaging artwork (AI or PDF) onto a physically accurate digital twin. Klyvr calibrates container dimensions, matte or glossy substrates, embossed rims, foil stamping, and optical glass refraction so every serif letter, bilingual accent, barcode, and ingredient claim renders at 100% print accuracy. Because no physical sample is required, CPG brands can validate packaging directions, populate Shopify product pages, and ship Meta pre-order ads weeks before cartons return from the printer. Every $800 Single-SKU Paid Pilot includes the reusable digital product asset, first concepts in 48 hours, and a final batch of three 4:5 static ads plus one 9:16 motion reel in 5 days.
+Dieline-to-3D product photography replaces physical studio shoots by mapping your approved flat packaging artwork (AI or PDF) onto a physically accurate digital twin. Klyvr calibrates container dimensions, matte or glossy substrates, embossed rims, foil stamping, and optical glass refraction so every serif letter, bilingual accent, barcode, and ingredient claim renders at 100% print accuracy. Because no physical sample is required, CPG brands can validate packaging directions, populate Shopify product pages, and ship Meta pre-order ads weeks before cartons return from the printer. Every $499 Single-SKU Paid Pilot includes the reusable digital product asset, first concepts in 48 hours, and a final batch of three 4:5 static ads plus one 9:16 motion reel in 5 days.
 
 ### 01 · Asa Cha — Folding Carton & Cylindrical Tin
 
@@ -76,7 +76,7 @@ Yes. Per Klyvr’s Privacy Policy, all packaging dielines, label artwork, produc
 
 ### Can we reuse the digital twin for future seasonal ad batches?
 
-Yes. Every $800 Paid Pilot creates a reusable digital product asset for your SKU. Afterward, we can produce fresh seasonal campaigns, new hooks, or recurring batches from the approved asset without rebuilding geometry from scratch.
+Yes. Every $499 Paid Pilot creates a reusable digital product asset for your SKU. Afterward, we can produce fresh seasonal campaigns, new hooks, or recurring batches from the approved asset without rebuilding geometry from scratch.
 
 ## Send one dieline. Get four finished ads.
 
@@ -85,7 +85,7 @@ Drop your product link and we’ll confirm the exact packaging artwork we need, 
 ---
 
 Canonical URL: https://www.klyvr.art/dieline-to-3d-photography
-Start a Pilot ($800 single-SKU): https://www.klyvr.art/#cta
+Start a Pilot ($499 single-SKU): https://www.klyvr.art/#cta
 Book a 30-min call: https://calendly.com/newstart6004/30min
 Email: waqas@klyvr.art
 AI Summary: https://www.klyvr.art/llms.txt
